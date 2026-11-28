@@ -2096,3 +2096,4 @@
 {"ts":"2026-11-28T20:16:45.409Z","event":"exit","session_id":"9b09e67c-4e7f-4fe7-ba1a-fbe48cc70787","page":"booking-lash/date","duration_seconds":9,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-28T20:16:50.583Z","event":"view","session_id":"9b09e67c-4e7f-4fe7-ba1a-fbe48cc70787","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-28T20:16:50.755Z","event":"exit","session_id":"9b09e67c-4e7f-4fe7-ba1a-fbe48cc70787","page":"booking-lash/services-addons","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-28T20:16:59.413Z","event":"view","session_id":"9b09e67c-4e7f-4fe7-ba1a-fbe48cc70787","page":"/shawntavia-lashes","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
