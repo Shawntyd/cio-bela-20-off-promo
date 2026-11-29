@@ -2207,3 +2207,4 @@
 {"ts":"2026-11-29T20:59:27.107Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/deposit","duration_seconds":26,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T21:10:15.371Z","event":"view","session_id":"da330f15-f4bf-40d4-9f03-c78e07d0290c","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T21:10:25.683Z","event":"view","session_id":"da330f15-f4bf-40d4-9f03-c78e07d0290c","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T21:30:47.717Z","event":"view","session_id":"5f35fba4-1287-4160-91ea-0c027999f085","page":"/professional-development/nail-art-accrylic-course","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
