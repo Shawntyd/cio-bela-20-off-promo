@@ -2145,3 +2145,4 @@
 {"ts":"2026-11-29T15:24:15.033Z","event":"view","session_id":"35b04cb0-a58d-43e3-b16b-4643f9404a82","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T16:20:55.519Z","event":"view","session_id":"fb14184b-3a2a-4f70-bd31-7be8c71414e4","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T16:21:00.625Z","event":"view","session_id":"fb14184b-3a2a-4f70-bd31-7be8c71414e4","page":"/permanent-jewelry","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T16:25:40.930Z","event":"view","session_id":"63c77d1a-b88d-4078-9b4d-35c7ea991b3f","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
