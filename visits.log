@@ -2201,3 +2201,4 @@
 {"ts":"2026-11-29T20:58:36.869Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/select-artist","duration_seconds":11,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T20:58:50.627Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/client-info","duration_seconds":14,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T20:58:50.626Z","event":"view","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T20:59:00.908Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/waiver","duration_seconds":10,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
