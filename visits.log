@@ -2181,3 +2181,4 @@
 {"ts":"2026-11-29T20:56:32.775Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/select-service","duration_seconds":41,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T20:56:55.999Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/date","duration_seconds":23,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T20:56:55.973Z","event":"view","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T20:56:59.329Z","event":"exit","session_id":"1b6876f8-7f85-4fd2-902c-882c8ebe2e5b","page":"booking-nail-svc/time","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
