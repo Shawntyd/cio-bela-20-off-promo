@@ -2215,3 +2215,4 @@
 {"ts":"2026-11-29T23:09:41.576Z","event":"view","session_id":"8740ac35-e747-4f7b-9333-1558c3715b98","page":"/waxing-by-artist","duration_seconds":"","referrer":"https://www.ciobelasalons.com/wax-services-selection","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T23:09:41.665Z","event":"view","session_id":"8740ac35-e747-4f7b-9333-1558c3715b98","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T23:36:04.610Z","event":"view","session_id":"f9663c69-a08c-4e2b-b33a-9cd44ad64eb2","page":"/contact-us","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T23:36:57.534Z","event":"view","session_id":"3bab9ad5-1d47-4f7e-9827-ee0234eee0e2","page":"/blog","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
