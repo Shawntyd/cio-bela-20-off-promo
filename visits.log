@@ -2116,3 +2116,4 @@
 {"ts":"2026-11-28T22:51:27.402Z","event":"exit","session_id":"1bf92e17-f781-440e-9d9c-9e877986c7c5","page":"/booking/wax-by-artist","duration_seconds":1,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-28T23:34:41.076Z","event":"view","session_id":"68be97c3-9b5b-4201-90d2-5abb9c776a94","page":"/waxing-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T00:08:34.135Z","event":"view","session_id":"e912f801-fb5f-4852-8752-6f385b499c2e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T00:08:37.578Z","event":"view","session_id":"e912f801-fb5f-4852-8752-6f385b499c2e","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
