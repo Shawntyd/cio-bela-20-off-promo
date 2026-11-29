@@ -2138,3 +2138,4 @@
 {"ts":"2026-11-29T08:51:40.438Z","event":"view","session_id":"c19a5cea-2659-4878-bb37-95110cd8db5b","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T09:14:31.241Z","event":"view","session_id":"18abc450-e564-4f36-b9fa-cf1a47c1a214","page":"/lash-artist-portal","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-29T09:39:09.403Z","event":"view","session_id":"16734bcf-acff-48f4-aae9-37dbf6087842","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-29T09:39:16.019Z","event":"exit","session_id":"16734bcf-acff-48f4-aae9-37dbf6087842","page":"/nail-services-cio-bela","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
