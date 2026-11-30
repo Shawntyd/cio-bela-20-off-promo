@@ -2312,3 +2312,4 @@
 {"ts":"2026-11-30T15:24:53.107Z","event":"view","session_id":"9a275685-6509-4c09-9feb-714f6ea6f1f0","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-30T15:28:07.786Z","event":"view","session_id":"3bc0c959-9c80-4ec5-b67d-3ac16d407c1e","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-11-30T15:32:01.001Z","event":"view","session_id":"52a3f73a-2152-4561-bb29-999e705021e4","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-11-30T15:34:13.846Z","event":"view","session_id":"593f9f01-543e-4d36-be8d-774a83325078","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
