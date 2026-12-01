@@ -2466,3 +2466,4 @@
 {"ts":"2026-12-01T04:34:47.588Z","event":"view","session_id":"53fbb40e-878f-45aa-85e2-fc08eb5053ce","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T04:34:52.393Z","event":"view","session_id":"53fbb40e-878f-45aa-85e2-fc08eb5053ce","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T05:03:53.320Z","event":"view","session_id":"619b969e-f135-4235-aeac-e7070b4d73ce","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-01T05:04:37.229Z","event":"view","session_id":"619b969e-f135-4235-aeac-e7070b4d73ce","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
