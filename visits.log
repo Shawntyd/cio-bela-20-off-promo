@@ -2405,3 +2405,4 @@
 {"ts":"2026-12-01T01:03:25.336Z","event":"view","session_id":"6f113dd8-1152-4648-ae86-4cca9d5fa94e","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T01:04:12.117Z","event":"exit","session_id":"6f113dd8-1152-4648-ae86-4cca9d5fa94e","page":"booking-nail-svc/select-service","duration_seconds":47,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T01:04:12.100Z","event":"view","session_id":"6f113dd8-1152-4648-ae86-4cca9d5fa94e","page":"booking-nail-svc/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-01T01:16:16.467Z","event":"view","session_id":"2e289456-13dc-4d42-86b0-297b7239d119","page":"/hair-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
