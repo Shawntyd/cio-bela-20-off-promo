@@ -2520,3 +2520,4 @@
 {"ts":"2026-12-01T19:13:07.916Z","event":"view","session_id":"bc91f5c4-83ca-4fb4-8a0a-52ecc6340f0c","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T19:46:17.862Z","event":"view","session_id":"9c80f64d-2d19-4434-a2bd-758189357590","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T19:46:26.063Z","event":"view","session_id":"9c80f64d-2d19-4434-a2bd-758189357590","page":"/wax-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-01T19:46:37.846Z","event":"view","session_id":"9c80f64d-2d19-4434-a2bd-758189357590","page":"/wax-services-selection","duration_seconds":"","referrer":"https://www.ciobelasalons.com/wax-services","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
