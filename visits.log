@@ -2408,3 +2408,4 @@
 {"ts":"2026-12-01T01:16:16.467Z","event":"view","session_id":"2e289456-13dc-4d42-86b0-297b7239d119","page":"/hair-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T01:18:06.509Z","event":"view","session_id":"1ba05aba-baab-40bc-98cd-c8c36eceed50","page":"/hair-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T01:18:16.695Z","event":"view","session_id":"7f43ca00-4c44-4a96-b977-2264a303a48e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-01T01:18:44.881Z","event":"view","session_id":"7f43ca00-4c44-4a96-b977-2264a303a48e","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
