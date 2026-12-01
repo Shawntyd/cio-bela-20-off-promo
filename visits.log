@@ -2419,3 +2419,4 @@
 {"ts":"2026-12-01T01:29:02.944Z","event":"view","session_id":"4d5b9b9f-8211-4bf9-b7a8-1c31b26d0fe7","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T02:02:48.143Z","event":"view","session_id":"4cf6c8a7-d5e5-4011-b6ff-c1090ddcd95b","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-01T02:03:32.031Z","event":"view","session_id":"4cf6c8a7-d5e5-4011-b6ff-c1090ddcd95b","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-01T02:15:26.562Z","event":"view","session_id":"cdf3c4c9-ee04-4d41-9bd0-2aa3613ab802","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
