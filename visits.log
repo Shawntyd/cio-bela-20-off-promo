@@ -2637,3 +2637,4 @@
 {"ts":"2026-12-02T03:30:05.789Z","event":"exit","session_id":"91454d89-dbfb-44aa-95e3-ac0f3a9f310a","page":"booking-wax/services-addons","duration_seconds":15,"referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-02T03:30:05.803Z","event":"view","session_id":"91454d89-dbfb-44aa-95e3-ac0f3a9f310a","page":"booking-wax/date","duration_seconds":"","referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-02T03:30:37.991Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T03:30:38.050Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
