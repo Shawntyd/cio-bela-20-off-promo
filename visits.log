@@ -2623,3 +2623,4 @@
 {"ts":"2026-12-02T03:09:58.138Z","event":"exit","session_id":"443df62b-c3c3-4903-b2d8-57155c483bac","page":"booking-nail-svc/time","duration_seconds":30,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T03:21:20.230Z","event":"view","session_id":"443df62b-c3c3-4903-b2d8-57155c483bac","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"https://www.ciobelasalons.com/nail-services-cio-bela","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T03:28:21.012Z","event":"view","session_id":"3b530464-15dd-4777-91a5-6ad475025da3","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T03:28:20.908Z","event":"view","session_id":"e6724f7e-9c1f-48a5-85c8-e1a081f0fc0e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
