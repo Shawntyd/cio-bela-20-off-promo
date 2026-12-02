@@ -2652,3 +2652,4 @@
 {"ts":"2026-12-02T03:34:09.529Z","event":"view","session_id":"020d5972-935c-4b27-8674-735241d9a719","page":"booking-wax/time","duration_seconds":"","referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-02T03:34:22.877Z","event":"exit","session_id":"020d5972-935c-4b27-8674-735241d9a719","page":"booking-wax/time","duration_seconds":13,"referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-02T03:34:57.279Z","event":"view","session_id":"6ca715ab-3f0d-4ca7-8e36-56c040744abc","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T03:34:57.107Z","event":"view","session_id":"e4475b66-5302-4148-b7a5-4931911adcff","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
