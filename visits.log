@@ -2743,3 +2743,4 @@
 {"ts":"2026-12-02T07:09:57.431Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T07:10:10.944Z","event":"view","session_id":"f3f21449-c7a9-4f79-ba97-f858ea51e592","page":"/tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T11:35:36.655Z","event":"view","session_id":"f2c3cfdf-a483-45d5-aabc-1242168b95af","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":""}
+{"ts":"2026-12-02T11:35:38.282Z","event":"holiday_open","session_id":"d9bf976f-73bd-4293-b44f-0d54a6cd5433","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":"","device":"mobile"}
