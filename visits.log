@@ -2932,3 +2932,4 @@
 {"ts":"2026-12-02T13:16:06.299Z","event":"view","session_id":"cbf6c57a-b919-4043-8259-995d9c76ba15","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T13:16:06.366Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T14:16:07.440Z","event":"view","session_id":"6395262c-717b-4fda-aba4-5f748e555941","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T14:48:21.043Z","event":"view","session_id":"6befd557-33a6-4689-829a-99b056a8322d","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"email","utm_medium":"flodesk","utm_campaign":"december_2026","utm_content":"refills_image"}
