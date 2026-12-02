@@ -2741,3 +2741,4 @@
 {"ts":"2026-12-02T06:59:11.666Z","event":"view","session_id":"7649e3c9-63df-49dc-9129-53e5a3ca4138","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T06:59:38.018Z","event":"view","session_id":"7649e3c9-63df-49dc-9129-53e5a3ca4138","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T07:09:57.431Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T07:10:10.944Z","event":"view","session_id":"f3f21449-c7a9-4f79-ba97-f858ea51e592","page":"/tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
