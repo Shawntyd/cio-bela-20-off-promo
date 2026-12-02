@@ -2625,3 +2625,4 @@
 {"ts":"2026-12-02T03:28:21.012Z","event":"view","session_id":"3b530464-15dd-4777-91a5-6ad475025da3","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T03:28:20.908Z","event":"view","session_id":"e6724f7e-9c1f-48a5-85c8-e1a081f0fc0e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T03:28:31.474Z","event":"view","session_id":"91454d89-dbfb-44aa-95e3-ac0f3a9f310a","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
+{"ts":"2026-12-02T03:28:38.319Z","event":"view","session_id":"91454d89-dbfb-44aa-95e3-ac0f3a9f310a","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
