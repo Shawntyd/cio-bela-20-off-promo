@@ -2689,3 +2689,4 @@
 {"ts":"2026-12-02T04:04:18.541Z","event":"view","session_id":"f532c8e9-fb35-47ed-b288-050324866a68","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T04:04:20.654Z","event":"view","session_id":"453b2fc7-5db7-4922-b94c-4d3a2a13f52d","page":"/contact-us","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T04:04:22.682Z","event":"view","session_id":"f532c8e9-fb35-47ed-b288-050324866a68","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T04:04:27.667Z","event":"view","session_id":"842eea0d-5065-4693-afc5-962bf8c25f13","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
