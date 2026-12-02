@@ -2696,3 +2696,4 @@
 {"ts":"2026-12-02T04:08:13.692Z","event":"view","session_id":"64e2939c-4b67-4061-ab84-c51f5949bb9c","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T04:20:40.798Z","event":"view","session_id":"2f0bea01-d76e-4e21-9013-d7417ddaa528","page":"/contact-us","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T04:20:42.743Z","event":"view","session_id":"c27bdabf-c5c4-4cd3-a7ac-ef2f55080708","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T04:20:44.995Z","event":"view","session_id":"df4ab535-8463-4280-87aa-ee4e3abeea82","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
