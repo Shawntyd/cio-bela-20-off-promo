@@ -2582,3 +2582,4 @@
 {"ts":"2026-12-02T00:42:45.928Z","event":"view","session_id":"89b5f899-3bda-463a-a724-239e4ad3d068","page":"booking-nail/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T00:42:45.945Z","event":"exit","session_id":"89b5f899-3bda-463a-a724-239e4ad3d068","page":"booking-nail/date","duration_seconds":22,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T00:42:54.353Z","event":"exit","session_id":"89b5f899-3bda-463a-a724-239e4ad3d068","page":"booking-nail/time","duration_seconds":8,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T00:51:59.539Z","event":"view","session_id":"cd3327bf-e0ef-43ea-8af5-4d2550f102b1","page":"/xtreme-lashes-flashcure-uv-light","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
