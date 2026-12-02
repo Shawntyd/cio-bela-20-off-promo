@@ -3162,3 +3162,4 @@
 {"ts":"2026-12-02T18:54:06.904Z","event":"view","session_id":"c6c0328b-30a9-4b38-9df8-989bb54d1c10","page":"/memberships","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T18:54:10.365Z","event":"exit","session_id":"2f2223dc-00a6-492d-a311-212b24294c85","page":"booking-nail-svc/select-service","duration_seconds":13,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T18:54:24.235Z","event":"view","session_id":"d6503a94-0c41-4708-80dd-509ec92c9b86","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T18:55:38.450Z","event":"view","session_id":"6cc0f718-be0f-4b6f-94bc-e165fd589d9c","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
