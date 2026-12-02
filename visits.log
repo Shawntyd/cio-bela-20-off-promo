@@ -3158,3 +3158,4 @@
 {"ts":"2026-12-02T18:50:51.905Z","event":"view","session_id":"8622ec1a-588b-4d0a-9e2e-b4edf2590890","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T18:52:21.435Z","event":"view","session_id":"8622ec1a-588b-4d0a-9e2e-b4edf2590890","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T18:52:21.431Z","event":"view","session_id":"8622ec1a-588b-4d0a-9e2e-b4edf2590890","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T18:54:00.502Z","event":"view","session_id":"c6c0328b-30a9-4b38-9df8-989bb54d1c10","page":"/memberships","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
