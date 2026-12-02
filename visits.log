@@ -3145,3 +3145,4 @@
 {"ts":"2026-12-02T18:26:52.356Z","event":"exit","session_id":"b47fa36a-5af8-4f46-948e-bd8dd3e1901d","page":"booking-hair/date","duration_seconds":20,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T18:26:52.238Z","event":"view","session_id":"b47fa36a-5af8-4f46-948e-bd8dd3e1901d","page":"booking-hair/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T18:27:03.664Z","event":"exit","session_id":"b47fa36a-5af8-4f46-948e-bd8dd3e1901d","page":"booking-hair/time","duration_seconds":11,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T18:27:07.776Z","event":"view","session_id":"0c17c56e-dac0-4998-abb6-2b2da7eab82e","page":"/russian-manicure-the-woodlands","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_202625%","utm_content":""}
