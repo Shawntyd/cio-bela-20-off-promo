@@ -2930,3 +2930,4 @@
 {"ts":"2026-12-02T13:05:13.186Z","event":"holiday_section_view","session_id":"c8683314-9412-4dd2-9aec-52425a8a9f55","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"email","utm_medium":"flodesk","utm_campaign":"december_2026","utm_content":"refills_image","section":"how","device":"mobile"}
 {"ts":"2026-12-02T13:16:04.845Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-02T13:16:06.299Z","event":"view","session_id":"cbf6c57a-b919-4043-8259-995d9c76ba15","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-02T13:16:06.366Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
