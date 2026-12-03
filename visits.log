@@ -24,3 +24,4 @@
 {"ts":"2026-12-03T18:44:32.485Z","event":"exit","session_id":"87cf20ae-7881-4808-8bc6-26457b1517ab","page":"booking-wax-svc/date","duration_seconds":10,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-03T18:44:32.453Z","event":"view","session_id":"87cf20ae-7881-4808-8bc6-26457b1517ab","page":"booking-wax-svc/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-03T18:44:36.909Z","event":"exit","session_id":"87cf20ae-7881-4808-8bc6-26457b1517ab","page":"booking-wax-svc/time","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-03T18:47:44.671Z","event":"view","session_id":"87cf20ae-7881-4808-8bc6-26457b1517ab","page":"booking-wax-svc/select-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
