@@ -3380,3 +3380,4 @@
 {"ts":"2026-12-03T02:09:03.866Z","event":"exit","session_id":"b58aeec2-5b8e-4fe0-bfe8-c1f47cd343cd","page":"booking-wax-svc/waiver","duration_seconds":66,"referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":""}
 {"ts":"2026-12-03T02:09:28.885Z","event":"exit","session_id":"b58aeec2-5b8e-4fe0-bfe8-c1f47cd343cd","page":"booking-wax-svc/deposit","duration_seconds":25,"referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":""}
 {"ts":"2026-12-03T02:13:00.451Z","event":"view","session_id":"91986fca-9360-4005-89c8-87b54d6b2dbc","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-03T02:13:06.610Z","event":"view","session_id":"91986fca-9360-4005-89c8-87b54d6b2dbc","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
