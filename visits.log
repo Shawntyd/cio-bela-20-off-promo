@@ -207,3 +207,4 @@
 {"ts":"2026-12-04T06:07:56.257Z","event":"view","session_id":"46229901-3b79-4058-b226-d22e874a7f4f","page":"/nail-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T07:13:43.854Z","event":"view","session_id":"127241d2-41e9-4a92-8434-0fe61e2c74e8","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T07:13:49.688Z","event":"view","session_id":"127241d2-41e9-4a92-8434-0fe61e2c74e8","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T07:14:27.374Z","event":"view","session_id":"127241d2-41e9-4a92-8434-0fe61e2c74e8","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
