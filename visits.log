@@ -479,3 +479,4 @@
 {"ts":"2026-12-04T19:33:37.477Z","event":"view","session_id":"c1b7dd38-ba63-4697-a4cc-64490d5f10c0","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T19:33:40.870Z","event":"view","session_id":"bda6d3fb-36af-4a2a-8a08-d110d4cf84a8","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T19:33:43.331Z","event":"view","session_id":"b768f7a2-74f6-4aa0-b15e-d7e509ae178e","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T19:33:43.300Z","event":"view","session_id":"b768f7a2-74f6-4aa0-b15e-d7e509ae178e","page":"/hair-by-artist","duration_seconds":"","referrer":"https://www.ciobelasalons.com/hair-services","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
