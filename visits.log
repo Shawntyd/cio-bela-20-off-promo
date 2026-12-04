@@ -450,3 +450,4 @@
 {"ts":"2026-12-04T18:22:23.916Z","event":"view","session_id":"c63aae7c-5d14-411c-a875-7b1f03a33df9","page":"booking-lash/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T18:22:22.395Z","event":"view","session_id":"c63aae7c-5d14-411c-a875-7b1f03a33df9","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T18:22:28.778Z","event":"view","session_id":"c63aae7c-5d14-411c-a875-7b1f03a33df9","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T18:22:31.238Z","event":"exit","session_id":"c63aae7c-5d14-411c-a875-7b1f03a33df9","page":"booking-lash/time","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
