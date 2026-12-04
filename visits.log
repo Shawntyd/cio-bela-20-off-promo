@@ -99,3 +99,4 @@
 {"ts":"2026-12-03T23:40:58.297Z","event":"exit","session_id":"29004a9a-879f-4205-a07a-02046484c200","page":"booking-wax/services-addons","duration_seconds":6,"referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-03T23:54:54.581Z","event":"view","session_id":"77d1481b-50a3-4140-8de7-33786dd0ddac","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-03T23:56:14.261Z","event":"view","session_id":"13abed8d-995e-45e3-8b02-fc5347788906","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T00:04:09.364Z","event":"view","session_id":"dab55216-306c-4400-a329-c4235cf1bec4","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/hair-services","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
