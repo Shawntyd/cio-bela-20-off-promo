@@ -359,3 +359,4 @@
 {"ts":"2026-12-04T15:54:45.376Z","event":"view","session_id":"0bf682c3-f8d4-400f-a1ec-35d1d1091bc4","page":"booking-wax-svc/select-service","duration_seconds":"","referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-04T15:56:06.630Z","event":"exit","session_id":"0bf682c3-f8d4-400f-a1ec-35d1d1091bc4","page":"booking-wax-svc/select-service","duration_seconds":81,"referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-04T16:14:04.378Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T16:39:15.977Z","event":"view","session_id":"117288a0-9026-42f7-91e4-b67cac2c40a9","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
