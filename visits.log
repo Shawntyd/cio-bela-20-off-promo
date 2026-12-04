@@ -303,3 +303,4 @@
 {"ts":"2026-12-04T11:50:22.461Z","event":"exit","session_id":"22d2d015-11e5-48b9-8230-fc3d6a7f918a","page":"booking-nail-svc/time","duration_seconds":3,"referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":""}
 {"ts":"2026-12-04T12:04:34.872Z","event":"view","session_id":"904500dd-2815-4769-a136-65f0af308487","page":"/wax-consultation-viewer","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T13:44:59.642Z","event":"view","session_id":"9eeb45b3-d0a4-4984-a592-e2cefd0da61d","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T13:46:58.035Z","event":"view","session_id":"d2c72105-7c0c-4701-bf84-8094f631609c","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
