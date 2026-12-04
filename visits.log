@@ -307,3 +307,4 @@
 {"ts":"2026-12-04T13:48:34.233Z","event":"view","session_id":"74d3837d-2b32-4c85-9d78-f1e350d06caf","page":"/lash-artist-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T14:01:55.227Z","event":"view","session_id":"bc60e3df-36b1-4d81-9bb0-e9dd8f1125e5","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T14:10:00.638Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T14:31:34.496Z","event":"view","session_id":"508f6806-3525-4f3f-a0e2-7758f8d85858","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
