@@ -470,3 +470,4 @@
 {"ts":"2026-12-04T18:57:32.430Z","event":"exit","session_id":"450903a6-61b5-4d39-bf44-12bbddc45bba","page":"/booking/wax-by-artist","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T19:08:49.306Z","event":"view","session_id":"c07fe945-5757-4785-a765-41c20fc09687","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T19:09:08.340Z","event":"view","session_id":"c07fe945-5757-4785-a765-41c20fc09687","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-04T19:09:25.786Z","event":"view","session_id":"c07fe945-5757-4785-a765-41c20fc09687","page":"/xtreme-lashes-flashcure-uv-light","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
