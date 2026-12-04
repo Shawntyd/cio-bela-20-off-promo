@@ -260,3 +260,4 @@
 {"ts":"2026-12-04T10:27:52.726Z","event":"exit","session_id":"4eacab9b-120d-42ea-99d0-4837d961aa93","page":"booking-hair/services-addons","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T10:29:50.691Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-04T10:33:56.279Z","event":"view","session_id":"f963e9b5-966b-4a08-85f9-a431e8765c72","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":""}
+{"ts":"2026-12-04T10:33:56.251Z","event":"holiday_open","session_id":"3f46cb47-15d8-4a26-bdab-423ecb6881ea","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":"","device":"mobile"}
