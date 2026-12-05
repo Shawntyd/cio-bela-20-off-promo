@@ -715,3 +715,4 @@
 {"ts":"2026-12-05T19:56:47.848Z","event":"view","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T19:56:47.816Z","event":"exit","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/waiver","duration_seconds":29,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T19:57:16.199Z","event":"exit","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/deposit","duration_seconds":28,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T19:57:52.203Z","event":"deposit_paid","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/deposit-paid","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
