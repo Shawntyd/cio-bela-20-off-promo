@@ -711,3 +711,4 @@
 {"ts":"2026-12-05T19:55:41.954Z","event":"exit","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/time","duration_seconds":26,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T19:55:41.980Z","event":"view","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/client-info","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T19:56:19.008Z","event":"view","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T19:56:19.007Z","event":"exit","session_id":"d667ed03-5d64-44d9-bf14-b712cbe78cb1","page":"booking-wax/client-info","duration_seconds":37,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
