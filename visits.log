@@ -630,3 +630,4 @@
 {"ts":"2026-12-05T16:10:51.716Z","event":"view","session_id":"2d48f136-0bb5-42d3-94f5-054879811d16","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T16:10:51.807Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T16:42:01.165Z","event":"view","session_id":"8ef9531e-3798-4d32-a5c7-c0dc7b126364","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T16:48:45.323Z","event":"view","session_id":"c2f78f40-c56a-4288-b483-42ab216df1a5","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"email","utm_medium":"flodesk","utm_campaign":"december_2026","utm_content":"pairing_image"}
