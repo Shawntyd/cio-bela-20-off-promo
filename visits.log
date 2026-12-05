@@ -589,3 +589,4 @@
 {"ts":"2026-12-05T04:01:13.928Z","event":"view","session_id":"d7ebe4db-0346-4c1f-add2-9aa57097228a","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T04:02:03.231Z","event":"view","session_id":"dd411371-f2e2-4224-9578-132671bbdebf","page":"/professional-development","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T04:02:07.539Z","event":"exit","session_id":"dd411371-f2e2-4224-9578-132671bbdebf","page":"/professional-development","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T04:10:37.990Z","event":"view","session_id":"89d94588-2204-47d5-affb-1b895e7790bf","page":"/permanent-jewelry","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
