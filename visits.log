@@ -666,3 +666,4 @@
 {"ts":"2026-12-05T17:22:44.194Z","event":"exit","session_id":"3f7cf104-fc6e-4ba3-8f13-2c86f0d59695","page":"/booking/lash-by-artist","duration_seconds":15,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T17:33:45.862Z","event":"view","session_id":"c2b41b41-6e70-48bb-9df4-45f163dd4707","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T17:35:33.350Z","event":"view","session_id":"ce7de6b1-bd0e-4b33-a107-2477eddc6929","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T17:54:10.311Z","event":"view","session_id":"fc5f2d31-f124-4f32-b046-294b22c48a5d","page":"/internal-links","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
