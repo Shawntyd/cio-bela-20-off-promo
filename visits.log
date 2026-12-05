@@ -587,3 +587,4 @@
 {"ts":"2026-12-05T03:57:00.099Z","event":"exit","session_id":"1280c76b-b197-4baf-835e-2c482b68f01d","page":"/","duration_seconds":15,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T04:01:02.370Z","event":"view","session_id":"16366fd4-0ca3-4d01-8490-e9a84059267b","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T04:01:13.928Z","event":"view","session_id":"d7ebe4db-0346-4c1f-add2-9aa57097228a","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T04:02:03.231Z","event":"view","session_id":"dd411371-f2e2-4224-9578-132671bbdebf","page":"/professional-development","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
