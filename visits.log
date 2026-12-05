@@ -590,3 +590,4 @@
 {"ts":"2026-12-05T04:02:03.231Z","event":"view","session_id":"dd411371-f2e2-4224-9578-132671bbdebf","page":"/professional-development","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T04:02:07.539Z","event":"exit","session_id":"dd411371-f2e2-4224-9578-132671bbdebf","page":"/professional-development","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T04:10:37.990Z","event":"view","session_id":"89d94588-2204-47d5-affb-1b895e7790bf","page":"/permanent-jewelry","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T04:19:14.386Z","event":"view","session_id":"d55071ae-03ba-4988-8f8f-cd72b3441fbb","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
