@@ -674,3 +674,4 @@
 {"ts":"2026-12-05T18:22:30.869Z","event":"view","session_id":"ffc8657a-e2f6-4c28-bb8e-975b395536c3","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T18:29:21.159Z","event":"view","session_id":"b65e2783-329b-4a11-882e-bb3d32ff850f","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T18:30:30.233Z","event":"view","session_id":"b65e2783-329b-4a11-882e-bb3d32ff850f","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T18:30:53.892Z","event":"view","session_id":"b65e2783-329b-4a11-882e-bb3d32ff850f","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
