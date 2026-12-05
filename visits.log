@@ -614,3 +614,4 @@
 {"ts":"2026-12-05T14:22:40.408Z","event":"view","session_id":"817e6b40-5f0c-4bb0-8c38-e2a85e8c0663","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T14:22:45.457Z","event":"exit","session_id":"817e6b40-5f0c-4bb0-8c38-e2a85e8c0663","page":"/wax-services","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T14:52:01.448Z","event":"view","session_id":"dd7c5453-a10e-4ded-a597-c4741dafa5ad","page":"/","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T14:52:38.441Z","event":"view","session_id":"dd7c5453-a10e-4ded-a597-c4741dafa5ad","page":"/professional-development","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
