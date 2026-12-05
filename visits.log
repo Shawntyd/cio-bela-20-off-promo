@@ -682,3 +682,4 @@
 {"ts":"2026-12-05T18:31:25.204Z","event":"exit","session_id":"b65e2783-329b-4a11-882e-bb3d32ff850f","page":"booking-hair/services-addons","duration_seconds":10,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T18:32:27.888Z","event":"view","session_id":"0f871e69-8f40-4fa3-8ffe-414f0aea34a5","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-05T18:32:40.719Z","event":"view","session_id":"0f871e69-8f40-4fa3-8ffe-414f0aea34a5","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-05T18:32:48.326Z","event":"view","session_id":"e5968a94-6cb1-478c-97ed-ce4e476cc5d8","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
