@@ -791,3 +791,4 @@
 {"ts":"2026-12-06T02:13:57.945Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T03:38:24.277Z","event":"view","session_id":"206a902c-5205-4e9b-a2c5-eb9950c71830","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T03:38:32.216Z","event":"view","session_id":"88e7cc0a-a4e4-4ec5-b6ed-ffa633c7521e","page":"/cart-page","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-06T03:38:39.331Z","event":"view","session_id":"9d2f5536-60d9-4b39-a2b3-9af2bc8f4ebe","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
