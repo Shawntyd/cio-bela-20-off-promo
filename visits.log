@@ -811,3 +811,4 @@
 {"ts":"2026-12-06T04:18:22.867Z","event":"view","session_id":"489889cd-bd51-4fa4-8073-312771f22f91","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T04:18:26.153Z","event":"exit","session_id":"c7ad0719-2e50-4618-b78c-019dfe52172a","page":"/nail-salon-the-woodlands","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T04:18:29.269Z","event":"view","session_id":"61cce411-b91f-4261-85e6-aba09dd8a51b","page":"/tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-06T04:18:50.108Z","event":"view","session_id":"0664b407-b70b-4930-b54d-dc1c7698c19b","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
