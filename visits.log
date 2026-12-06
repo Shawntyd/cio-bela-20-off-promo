@@ -922,3 +922,4 @@
 {"ts":"2026-12-06T19:38:37.245Z","event":"exit","session_id":"aaf8d811-6d93-49ad-a4a6-b914dfc49d58","page":"/temp-nail","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T20:05:16.985Z","event":"view","session_id":"ea49ba43-3cdb-403d-a479-8f547b4c043f","page":"/nail-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T20:27:58.697Z","event":"view","session_id":"00f7ab20-e28d-49e9-963e-9bebf03fd11b","page":"/internal-links","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-06T20:36:35.865Z","event":"view","session_id":"8dd01275-a880-44e9-92d7-bfa82eb5bf94","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
