@@ -783,3 +783,4 @@
 {"ts":"2026-12-06T01:49:08.803Z","event":"view","session_id":"7a0765f7-7ce0-4ce9-91ef-cd0139fd9b13","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T01:49:09.281Z","event":"view","session_id":"7a0765f7-7ce0-4ce9-91ef-cd0139fd9b13","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-06T01:49:17.463Z","event":"view","session_id":"66d0980c-31b7-4378-8a2d-0e0b2cfd1634","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-06T02:12:25.595Z","event":"view","session_id":"9e90cf38-c4dc-42d3-a3d9-a16bc8db96dc","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
