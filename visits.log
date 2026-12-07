@@ -973,3 +973,4 @@
 {"ts":"2026-12-07T00:37:52.238Z","event":"deposit_paid","session_id":"b569cc21-9539-4b17-8aa2-1259b27a47f4","page":"booking-nail-svc/deposit-paid","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T00:37:52.222Z","event":"exit","session_id":"b569cc21-9539-4b17-8aa2-1259b27a47f4","page":"booking-nail-svc/deposit","duration_seconds":93,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T00:40:21.529Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-07T00:56:50.098Z","event":"view","session_id":"ea67fe00-442d-4733-82da-e5150291a27b","page":"/waxing-scheduling-pricing-strategy","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
