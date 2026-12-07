@@ -1180,3 +1180,4 @@
 {"ts":"2026-12-07T22:29:23.962Z","event":"exit","session_id":"62bc4dbb-b41f-42fa-87ec-0e8d98678b4e","page":"/booking/lash-by-artist","duration_seconds":20,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T22:29:38.323Z","event":"view","session_id":"97157dc3-7fa1-4515-a3aa-c74a93af906e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T22:30:32.548Z","event":"view","session_id":"6f1e5172-c3d9-4708-a13b-35fe1cc22fb8","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-07T22:32:58.543Z","event":"view","session_id":"aee0a313-cab3-471d-8181-63bdd0f4f636","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
