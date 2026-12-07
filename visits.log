@@ -971,3 +971,4 @@
 {"ts":"2026-12-07T00:36:19.408Z","event":"view","session_id":"b569cc21-9539-4b17-8aa2-1259b27a47f4","page":"booking-nail-svc/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T00:36:19.404Z","event":"exit","session_id":"b569cc21-9539-4b17-8aa2-1259b27a47f4","page":"booking-nail-svc/waiver","duration_seconds":23,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T00:37:52.238Z","event":"deposit_paid","session_id":"b569cc21-9539-4b17-8aa2-1259b27a47f4","page":"booking-nail-svc/deposit-paid","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-07T00:37:52.222Z","event":"exit","session_id":"b569cc21-9539-4b17-8aa2-1259b27a47f4","page":"booking-nail-svc/deposit","duration_seconds":93,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
