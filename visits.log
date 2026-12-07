@@ -1064,3 +1064,4 @@
 {"ts":"2026-12-07T09:03:27.841Z","event":"view","session_id":"dd6d5a6a-65fa-4727-9043-59a8e9be32e9","page":"/product-page/10-tanning-sessions","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T11:30:54.609Z","event":"view","session_id":"e955808e-b4bb-481a-adf2-e2abce15ae19","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T14:06:19.791Z","event":"view","session_id":"0516af98-1d51-4151-8fcc-f6beea1cf97f","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-07T14:06:25.803Z","event":"view","session_id":"0516af98-1d51-4151-8fcc-f6beea1cf97f","page":"/wax-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
