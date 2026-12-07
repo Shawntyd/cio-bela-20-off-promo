@@ -999,3 +999,4 @@
 {"ts":"2026-12-07T03:39:22.063Z","event":"exit","session_id":"3388efe8-92b5-4aa4-8594-4688521ea85c","page":"booking-hair/date","duration_seconds":20,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T03:39:22.064Z","event":"view","session_id":"3388efe8-92b5-4aa4-8594-4688521ea85c","page":"booking-hair/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-07T03:39:25.388Z","event":"exit","session_id":"3388efe8-92b5-4aa4-8594-4688521ea85c","page":"booking-hair/time","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-07T03:39:31.451Z","event":"view","session_id":"3388efe8-92b5-4aa4-8594-4688521ea85c","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
