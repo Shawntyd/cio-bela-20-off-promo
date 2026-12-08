@@ -1291,3 +1291,4 @@
 {"ts":"2026-12-08T02:58:36.183Z","event":"view","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:58:42.150Z","event":"view","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:58:42.177Z","event":"exit","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/date","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T03:02:39.724Z","event":"view","session_id":"e966b2f1-858e-4990-8eac-c1e403ae1d55","page":"/","duration_seconds":"","referrer":"https://search.yahoo.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
