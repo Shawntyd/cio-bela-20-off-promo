@@ -1615,3 +1615,4 @@
 {"ts":"2026-12-08T20:58:17.797Z","event":"view","session_id":"c39d0e25-3340-473b-bf60-61c66153b55b","page":"/","duration_seconds":"","referrer":"","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
 {"ts":"2026-12-08T20:58:18.868Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T20:58:25.344Z","event":"view","session_id":"c39d0e25-3340-473b-bf60-61c66153b55b","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
+{"ts":"2026-12-08T21:07:58.456Z","event":"view","session_id":"afa3372e-a789-4abc-8eb8-b08febbb22c2","page":"/","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
