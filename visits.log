@@ -1442,3 +1442,4 @@
 {"ts":"2026-12-08T07:59:37.801Z","event":"holiday_exit","session_id":"99885fad-3a38-4db6-869e-5fcd149f4f00","page":"/home-for-the-holidays","duration_seconds":3,"referrer":"https://facebook.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost","max_depth":"0","device":"mobile"}
 {"ts":"2026-12-08T08:09:45.483Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T08:09:47.016Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T08:09:49.019Z","event":"view","session_id":"90f74515-8b0b-494c-bdcb-6b5d446a6519","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
