@@ -1254,3 +1254,4 @@
 {"ts":"2026-12-08T02:09:16.343Z","event":"view","session_id":"50355fec-338a-4aec-9513-4a8b39001d5b","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:09:21.993Z","event":"view","session_id":"50355fec-338a-4aec-9513-4a8b39001d5b","page":"/join-our-team","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:09:35.849Z","event":"view","session_id":"50355fec-338a-4aec-9513-4a8b39001d5b","page":"/permanent-jewelry","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T02:15:14.189Z","event":"view","session_id":"8a15af54-aff3-42e3-b79e-74476acf7dae","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
