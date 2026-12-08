@@ -1283,3 +1283,4 @@
 {"ts":"2026-12-08T02:58:14.601Z","event":"exit","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/services-addons","duration_seconds":33,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:58:20.058Z","event":"view","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:58:20.049Z","event":"exit","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/date","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T02:58:22.623Z","event":"exit","session_id":"aac918f8-7464-424b-858a-cb25fb53ad1e","page":"booking-nail/time","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
