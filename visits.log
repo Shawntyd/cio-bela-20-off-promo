@@ -1252,3 +1252,4 @@
 {"ts":"2026-12-08T01:55:21.203Z","event":"view","session_id":"c14497c1-c42a-4a0b-aa96-d3d3540a8119","page":"booking-wax/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T01:55:21.171Z","event":"exit","session_id":"c14497c1-c42a-4a0b-aa96-d3d3540a8119","page":"/booking/wax-by-artist","duration_seconds":86,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T02:09:16.343Z","event":"view","session_id":"50355fec-338a-4aec-9513-4a8b39001d5b","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T02:09:21.993Z","event":"view","session_id":"50355fec-338a-4aec-9513-4a8b39001d5b","page":"/join-our-team","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
