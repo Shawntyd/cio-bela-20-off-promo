@@ -1339,3 +1339,4 @@
 {"ts":"2026-12-08T04:27:22.052Z","event":"view","session_id":"ce5d69e5-43e9-49df-87d6-fe4655c6d70b","page":"booking-nail/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T04:28:52.066Z","event":"exit","session_id":"ce5d69e5-43e9-49df-87d6-fe4655c6d70b","page":"booking-nail/services-addons","duration_seconds":90,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T04:38:26.637Z","event":"view","session_id":"b29c1975-8c00-4610-b4b7-e4b376c5a0a2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T04:38:30.018Z","event":"view","session_id":"b29c1975-8c00-4610-b4b7-e4b376c5a0a2","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
