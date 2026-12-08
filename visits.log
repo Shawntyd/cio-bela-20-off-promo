@@ -1556,3 +1556,4 @@
 {"ts":"2026-12-08T17:29:37.625Z","event":"exit","session_id":"c9b3f24c-16a6-4b7c-ac14-ff4eb789162b","page":"/booking/hair-by-artist","duration_seconds":11,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T17:36:58.656Z","event":"view","session_id":"909dd196-97b0-4cf1-813e-6a7541da5796","page":"/join-our-team","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-08T17:56:24.414Z","event":"view","session_id":"906ad447-bb3e-40be-9a43-92fa8bf377d7","page":"/internal-links","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-08T17:58:21.225Z","event":"view","session_id":"59ef21cd-ca37-402d-ad08-6f4af04402c3","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
