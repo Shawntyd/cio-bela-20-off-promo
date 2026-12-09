@@ -1768,3 +1768,4 @@
 {"ts":"2026-12-09T05:14:17.412Z","event":"exit","session_id":"83df2cd9-2beb-44fd-a800-2bf643377ee5","page":"booking-nail-svc/date","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T05:17:28.415Z","event":"view","session_id":"4721ba77-e08b-4719-9128-d081671471cf","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T05:17:51.877Z","event":"view","session_id":"d45c3429-3ff3-4493-8d6b-7b789679fcb3","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T05:18:25.232Z","event":"view","session_id":"d45c3429-3ff3-4493-8d6b-7b789679fcb3","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/hair-services","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
