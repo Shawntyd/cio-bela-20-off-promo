@@ -1807,3 +1807,4 @@
 {"ts":"2026-12-09T07:50:00.459Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T07:50:14.093Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T07:50:14.114Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T08:20:41.226Z","event":"view","session_id":"a94b8dc5-0808-4c77-a971-2124387510e6","page":"/home-for-the-holidays","duration_seconds":"","referrer":"https://facebook.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost"}
