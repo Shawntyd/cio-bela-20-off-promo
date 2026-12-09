@@ -1990,3 +1990,4 @@
 {"ts":"2026-12-09T22:59:08.292Z","event":"view","session_id":"99d74bba-e72a-4c24-ade9-e9680b8232f2","page":"booking-lash/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T22:59:08.271Z","event":"exit","session_id":"99d74bba-e72a-4c24-ade9-e9680b8232f2","page":"booking-lash/time","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T22:59:12.932Z","event":"view","session_id":"99d74bba-e72a-4c24-ade9-e9680b8232f2","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T22:59:12.930Z","event":"exit","session_id":"99d74bba-e72a-4c24-ade9-e9680b8232f2","page":"booking-lash/date","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
