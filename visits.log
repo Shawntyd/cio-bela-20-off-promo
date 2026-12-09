@@ -1655,3 +1655,4 @@
 {"ts":"2026-12-09T01:15:49.479Z","event":"exit","session_id":"e55646e8-9221-4e1c-b490-7fad987076b1","page":"booking-nail-svc/select-service","duration_seconds":37,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T01:29:26.218Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T01:36:38.075Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T01:56:59.337Z","event":"view","session_id":"38227c90-fab8-4d47-a944-fd9d2cbab2da","page":"/memberships","duration_seconds":"","referrer":"https://www.ciobela-eyelashextensions.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
