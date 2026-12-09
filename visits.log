@@ -1747,3 +1747,4 @@
 {"ts":"2026-12-09T04:07:12.547Z","event":"exit","session_id":"1caca496-8c9d-4a7d-a6ec-f566ab78d9e0","page":"/booking/nail-by-artist","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T04:07:11.128Z","event":"view","session_id":"1caca496-8c9d-4a7d-a6ec-f566ab78d9e0","page":"/booking/nail-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T04:47:24.562Z","event":"view","session_id":"e9681de0-6c9e-4460-86bb-a616e5fba4ec","page":"/wax-services-selection","duration_seconds":"","referrer":"https://www.snapchat.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T05:02:14.789Z","event":"view","session_id":"a9891c84-b00f-46a5-99f4-e4ff6a376985","page":"/","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
