@@ -1714,3 +1714,4 @@
 {"ts":"2026-12-09T02:42:35.739Z","event":"holiday_open","session_id":"01224b11-69b6-4157-a0cb-6f3ab23942f3","page":"/home-for-the-holidays","duration_seconds":"","referrer":"https://facebook.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost","device":"mobile"}
 {"ts":"2026-12-09T02:47:59.438Z","event":"view","session_id":"18b0c96b-dc69-4248-a21c-a44e97184ed2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T02:48:06.746Z","event":"view","session_id":"18b0c96b-dc69-4248-a21c-a44e97184ed2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T02:48:13.883Z","event":"view","session_id":"18b0c96b-dc69-4248-a21c-a44e97184ed2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
