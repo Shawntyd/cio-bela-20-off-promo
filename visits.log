@@ -1864,3 +1864,4 @@
 {"ts":"2026-12-09T13:45:58.373Z","event":"exit","session_id":"1e549d8b-6752-4e9e-8bd8-22fea7e7d4a6","page":"booking-nail/services-addons","duration_seconds":69,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T13:52:25.781Z","event":"view","session_id":"ae71f5c1-24ad-4ee0-913b-050c63a6e44a","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T13:52:52.131Z","event":"view","session_id":"8df1630c-8998-48bd-82b7-c125d35c5f37","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T14:02:12.491Z","event":"view","session_id":"51d08737-1de1-4026-98e6-31644d854cc6","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
