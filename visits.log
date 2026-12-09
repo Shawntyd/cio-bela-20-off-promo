@@ -1715,3 +1715,4 @@
 {"ts":"2026-12-09T02:47:59.438Z","event":"view","session_id":"18b0c96b-dc69-4248-a21c-a44e97184ed2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T02:48:06.746Z","event":"view","session_id":"18b0c96b-dc69-4248-a21c-a44e97184ed2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-09T02:48:13.883Z","event":"view","session_id":"18b0c96b-dc69-4248-a21c-a44e97184ed2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-09T02:49:51.921Z","event":"view","session_id":"b68cc584-18ca-4a9d-bdc6-6ce4f622dedf","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
