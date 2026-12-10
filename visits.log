@@ -2142,3 +2142,4 @@
 {"ts":"2026-12-10T05:14:29.459Z","event":"view","session_id":"507553b2-c3a3-468e-8c72-e7d0010a4e46","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:14:35.590Z","event":"view","session_id":"b3a9c000-3941-4a0e-a33c-0aa6a81b0e08","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:14:53.724Z","event":"view","session_id":"a4e9febc-9b73-4768-a56d-e3b4a7f1999c","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T05:14:53.726Z","event":"view","session_id":"a4e9febc-9b73-4768-a56d-e3b4a7f1999c","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
