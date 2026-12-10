@@ -2282,3 +2282,4 @@
 {"ts":"2026-12-10T06:01:28.127Z","event":"view","session_id":"a15b27f3-a4cf-4a24-b57a-15cf1f484124","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T06:01:46.113Z","event":"view","session_id":"61bb056f-bc7b-48f2-bf62-bc3d24f77d74","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T06:01:46.473Z","event":"view","session_id":"61bb056f-bc7b-48f2-bf62-bc3d24f77d74","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T06:02:07.375Z","event":"view","session_id":"45922bc8-eb67-4ce3-a3cd-05d538694903","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
