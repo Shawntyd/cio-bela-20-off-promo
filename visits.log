@@ -2276,3 +2276,4 @@
 {"ts":"2026-12-10T05:56:03.803Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/client-info","duration_seconds":67,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:56:12.271Z","event":"view","session_id":"900e2511-a25b-4075-9a48-99c044b1699d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:56:27.968Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/waiver","duration_seconds":24,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T06:00:40.786Z","event":"view","session_id":"49ac046d-9a06-43f6-b85f-9feab159e4b2","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
