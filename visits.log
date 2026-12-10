@@ -2082,3 +2082,4 @@
 {"ts":"2026-12-10T03:36:23.434Z","event":"view","session_id":"08220423-3606-4d5a-8813-54c7f9ca3a97","page":"booking-hair/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T03:36:35.984Z","event":"view","session_id":"08220423-3606-4d5a-8813-54c7f9ca3a97","page":"booking-hair/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T03:36:35.980Z","event":"exit","session_id":"08220423-3606-4d5a-8813-54c7f9ca3a97","page":"booking-hair/services-addons","duration_seconds":13,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T03:36:41.087Z","event":"exit","session_id":"08220423-3606-4d5a-8813-54c7f9ca3a97","page":"booking-hair/date","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
