@@ -2096,3 +2096,4 @@
 {"ts":"2026-12-10T04:01:03.136Z","event":"view","session_id":"a5d599e7-d9d2-46a4-946e-b9b01ef1478f","page":"booking-hair/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T04:01:32.394Z","event":"exit","session_id":"a5d599e7-d9d2-46a4-946e-b9b01ef1478f","page":"booking-hair/services-addons","duration_seconds":29,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T04:04:19.906Z","event":"view","session_id":"6e00ab56-d060-43da-babc-92a727f23ef4","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T04:04:23.310Z","event":"view","session_id":"6e00ab56-d060-43da-babc-92a727f23ef4","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
