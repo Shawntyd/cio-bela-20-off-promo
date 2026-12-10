@@ -2139,3 +2139,4 @@
 {"ts":"2026-12-10T05:14:05.920Z","event":"view","session_id":"1f8b17de-c622-4c73-8cb7-887be3aa69a2","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:14:14.768Z","event":"view","session_id":"ad7cd7e7-9cd5-4176-953f-1235c3981312","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:14:27.096Z","event":"view","session_id":"507553b2-c3a3-468e-8c72-e7d0010a4e46","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T05:14:29.459Z","event":"view","session_id":"507553b2-c3a3-468e-8c72-e7d0010a4e46","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
