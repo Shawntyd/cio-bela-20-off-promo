@@ -2249,3 +2249,4 @@
 {"ts":"2026-12-10T05:30:16.410Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/client-info","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:30:21.424Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/waiver","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:30:21.426Z","event":"view","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T05:32:21.368Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/deposit","duration_seconds":120,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
