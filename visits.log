@@ -2454,3 +2454,4 @@
 {"ts":"2026-12-10T15:51:59.248Z","event":"view","session_id":"a751e2d6-04c1-46bb-97cf-70a77d972638","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T15:52:44.653Z","event":"view","session_id":"f624fed9-7556-4120-bc1d-1830a84ab593","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T15:52:54.127Z","event":"view","session_id":"f624fed9-7556-4120-bc1d-1830a84ab593","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T15:53:10.249Z","event":"view","session_id":"f624fed9-7556-4120-bc1d-1830a84ab593","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
