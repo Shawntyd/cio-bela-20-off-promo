@@ -2315,3 +2315,4 @@
 {"ts":"2026-12-10T06:59:36.776Z","event":"view","session_id":"d0158f2a-d7ad-4bde-984e-b469823944ed","page":"/copy-of-nails-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T06:59:36.763Z","event":"view","session_id":"d0158f2a-d7ad-4bde-984e-b469823944ed","page":"/booking/nail-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T06:59:43.845Z","event":"exit","session_id":"d0158f2a-d7ad-4bde-984e-b469823944ed","page":"/booking/nail-by-artist","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T06:59:44.023Z","event":"view","session_id":"d0158f2a-d7ad-4bde-984e-b469823944ed","page":"booking-nail/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
