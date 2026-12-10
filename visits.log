@@ -2298,3 +2298,4 @@
 {"ts":"2026-12-10T06:19:11.985Z","event":"exit","session_id":"f48f804d-f56a-4dab-99cc-eb04d948f0d1","page":"/booking/lash-by-artist","duration_seconds":8,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T06:27:29.966Z","event":"view","session_id":"db6132d1-7c60-4460-bc11-01aa96c50075","page":"/pricing-plans/plans-pricing","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T06:46:42.613Z","event":"view","session_id":"134eb30b-b514-478b-8bfe-4805a7baee90","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T06:50:45.461Z","event":"view","session_id":"073bab24-d0ca-442c-8abd-28d034420316","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
