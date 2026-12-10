@@ -2404,3 +2404,4 @@
 {"ts":"2026-12-10T11:02:53.931Z","event":"view","session_id":"97ca9fd9-b5f8-4e26-8d05-90f9018ac254","page":"/waxing-specialist-form","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T11:19:15.824Z","event":"view","session_id":"1fcfcc99-9ff9-4efa-822e-258df38b65dd","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T11:19:17.322Z","event":"holiday_open","session_id":"28b8d995-7f00-40e3-a64f-3b5b79b8839d","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":"","device":"desktop"}
+{"ts":"2026-12-10T11:19:16.968Z","event":"view","session_id":"1fcfcc99-9ff9-4efa-822e-258df38b65dd","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
