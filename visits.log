@@ -2270,3 +2270,4 @@
 {"ts":"2026-12-10T05:53:34.875Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/date","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:53:34.875Z","event":"view","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:54:39.582Z","event":"view","session_id":"7c906060-2ee6-4ca0-8fca-b3d9c1396324","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T05:54:56.837Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/time","duration_seconds":82,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
