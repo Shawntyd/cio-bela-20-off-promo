@@ -2116,3 +2116,4 @@
 {"ts":"2026-12-10T04:49:38.047Z","event":"view","session_id":"abc107a9-e101-4796-bbd1-ccb9b417d6e2","page":"/temp-nail","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T04:59:33.173Z","event":"view","session_id":"d7da9a91-8fe1-4822-b272-0282d514d6a0","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:05:17.448Z","event":"view","session_id":"bbb1b9a5-aa9b-4c5a-9b4f-dfbc2f50a85d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T05:05:22.719Z","event":"view","session_id":"bbb1b9a5-aa9b-4c5a-9b4f-dfbc2f50a85d","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
