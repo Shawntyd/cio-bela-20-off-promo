@@ -2432,3 +2432,4 @@
 {"ts":"2026-12-10T13:01:10.564Z","event":"view","session_id":"8c0d633e-8430-44c8-a7c3-523e2bc42a8a","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T13:01:44.457Z","event":"view","session_id":"5f8bbe52-8c0f-4cae-ae9a-b7344d5f7966","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T13:42:55.791Z","event":"view","session_id":"a086ddf3-ea01-47c9-9066-2faad081f67a","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T13:42:59.180Z","event":"view","session_id":"a086ddf3-ea01-47c9-9066-2faad081f67a","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
