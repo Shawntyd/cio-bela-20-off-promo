@@ -2240,3 +2240,4 @@
 {"ts":"2026-12-10T05:29:07.400Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/deposit","duration_seconds":162,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:29:48.389Z","event":"view","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-10T05:29:49.652Z","event":"view","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/client-info","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-10T05:29:49.651Z","event":"exit","session_id":"d88b62a6-875b-4201-9422-ab48db77474d","page":"booking-lash/waiver","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
