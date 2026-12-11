@@ -3028,3 +3028,4 @@
 {"ts":"2026-12-11T18:45:49.254Z","event":"view","session_id":"56f47923-fca4-4c77-8a61-d242e79a7e86","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T18:46:51.903Z","event":"exit","session_id":"56f47923-fca4-4c77-8a61-d242e79a7e86","page":"booking-nail-svc/select-service","duration_seconds":63,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T18:53:46.232Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-11T18:53:48.324Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
