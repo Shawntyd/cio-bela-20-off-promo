@@ -2920,3 +2920,4 @@
 {"ts":"2026-12-11T04:18:40.073Z","event":"view","session_id":"00c7e112-8a66-4a5e-92c1-dda0730da5d0","page":"/booking/nail-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T04:19:06.246Z","event":"view","session_id":"00c7e112-8a66-4a5e-92c1-dda0730da5d0","page":"booking-nail/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T04:19:06.257Z","event":"exit","session_id":"00c7e112-8a66-4a5e-92c1-dda0730da5d0","page":"/booking/nail-by-artist","duration_seconds":26,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-11T04:19:39.125Z","event":"exit","session_id":"00c7e112-8a66-4a5e-92c1-dda0730da5d0","page":"booking-nail/services-addons","duration_seconds":33,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
