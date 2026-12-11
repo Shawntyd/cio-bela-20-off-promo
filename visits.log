@@ -2928,3 +2928,4 @@
 {"ts":"2026-12-11T04:50:52.869Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T04:59:29.236Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T05:01:58.905Z","event":"view","session_id":"e35266f1-1831-4878-b95a-d6b70cafeb50","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-11T05:10:08.756Z","event":"view","session_id":"a1376dc7-845e-4bdd-b063-27e67df33b1b","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
