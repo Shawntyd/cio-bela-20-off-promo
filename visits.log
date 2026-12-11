@@ -3077,3 +3077,4 @@
 {"ts":"2026-12-11T20:58:24.024Z","event":"view","session_id":"24c85438-d640-44c8-9f4d-4c5b48743aef","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T20:58:22.049Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T20:58:36.444Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-11T21:28:08.676Z","event":"holiday_open","session_id":"df7c4118-7529-46a5-9ea9-271fd91a5612","page":"/home-for-the-holidays","duration_seconds":"","referrer":"http://m.facebook.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost","device":"mobile"}
