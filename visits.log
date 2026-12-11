@@ -3106,3 +3106,4 @@
 {"ts":"2026-12-11T22:02:17.767Z","event":"view","session_id":"ab38f8ec-1a52-4283-9c2e-2bcdfc404700","page":"booking-nail/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T22:02:36.633Z","event":"exit","session_id":"ab38f8ec-1a52-4283-9c2e-2bcdfc404700","page":"booking-nail/waiver","duration_seconds":19,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-11T22:02:36.644Z","event":"view","session_id":"ab38f8ec-1a52-4283-9c2e-2bcdfc404700","page":"booking-nail/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-11T22:04:28.989Z","event":"exit","session_id":"ab38f8ec-1a52-4283-9c2e-2bcdfc404700","page":"booking-nail/deposit","duration_seconds":112,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
