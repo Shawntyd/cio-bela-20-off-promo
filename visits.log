@@ -3217,3 +3217,4 @@
 {"ts":"2026-12-12T03:43:54.424Z","event":"view","session_id":"fd1eee10-56c3-49dd-987a-c8d806dcb063","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-12T03:43:56.814Z","event":"exit","session_id":"4e7531f8-a3ba-4f5a-9585-832c7b1e31ff","page":"booking-nail-svc/select-artist","duration_seconds":52,"referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":""}
 {"ts":"2026-12-12T03:43:57.494Z","event":"view","session_id":"7723132c-1614-4cab-8c76-f9d532fe057a","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-12T03:44:04.586Z","event":"view","session_id":"7723132c-1614-4cab-8c76-f9d532fe057a","page":"/memberships","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
