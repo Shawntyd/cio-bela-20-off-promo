@@ -3244,3 +3244,4 @@
 {"ts":"2026-12-12T13:18:11.571Z","event":"exit","session_id":"73f747db-ff84-4d79-8fa3-c5a157c90635","page":"/","duration_seconds":10,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-12T13:20:09.732Z","event":"view","session_id":"ed9f9f66-3d32-4436-ba9a-e1476a60f534","page":"/","duration_seconds":"","referrer":"","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":""}
 {"ts":"2026-12-12T13:20:11.814Z","event":"view","session_id":"ed9f9f66-3d32-4436-ba9a-e1476a60f534","page":"/","duration_seconds":"","referrer":"","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":""}
+{"ts":"2026-12-12T13:20:21.753Z","event":"view","session_id":"c7d03f6c-7ccf-40b0-a609-7fe70472c2ec","page":"/","duration_seconds":"","referrer":"","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":""}
