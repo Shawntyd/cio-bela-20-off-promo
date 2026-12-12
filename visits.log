@@ -3330,3 +3330,4 @@
 {"ts":"2026-12-12T17:38:53.328Z","event":"view","session_id":"6ef68d12-12c6-4a25-b532-95d576fd2656","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-12T17:39:18.034Z","event":"view","session_id":"6ef68d12-12c6-4a25-b532-95d576fd2656","page":"/join-our-team","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-12T17:49:53.821Z","event":"view","session_id":"4c8336ff-f893-4b7f-a526-70552b25691c","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-12T17:49:53.775Z","event":"view","session_id":"f2002b65-1662-4267-8cd4-a6f5cb1992e6","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
