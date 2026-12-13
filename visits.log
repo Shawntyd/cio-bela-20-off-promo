@@ -240,3 +240,4 @@
 {"ts":"2026-12-13T22:22:08.326Z","event":"view","session_id":"88f7dc35-8cab-4019-b3c3-aebd0e31f999","page":"/","duration_seconds":"","referrer":"https://facebook.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"120252754956020383"}
 {"ts":"2026-12-13T22:35:21.799Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T22:35:23.252Z","event":"view","session_id":"4bffc67e-bc08-47b2-adbb-86ab9a69d00e","page":"/hair-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-13T23:46:12.742Z","event":"view","session_id":"47f1dacc-cc96-4915-b89f-0492df432cf3","page":"/home-for-the-holidays","duration_seconds":"","referrer":"https://facebook.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost"}
