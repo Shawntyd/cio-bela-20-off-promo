@@ -221,3 +221,4 @@
 {"ts":"2026-12-13T18:11:09.299Z","event":"view","session_id":"1eb90bc3-b9cc-449c-be9f-67ad4ab6ea5f","page":"booking-nail/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T18:11:09.310Z","event":"exit","session_id":"1eb90bc3-b9cc-449c-be9f-67ad4ab6ea5f","page":"booking-nail/services-addons","duration_seconds":27,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T18:11:14.970Z","event":"exit","session_id":"1eb90bc3-b9cc-449c-be9f-67ad4ab6ea5f","page":"booking-nail/date","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-13T18:23:24.558Z","event":"view","session_id":"a06d204f-6339-41b6-ae01-3ebd35b53aa9","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
