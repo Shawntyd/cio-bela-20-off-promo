@@ -128,3 +128,4 @@
 {"ts":"2026-12-13T08:28:01.655Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T08:44:31.823Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T08:44:33.310Z","event":"holiday_open","session_id":"5083cb05-4b58-4deb-a632-1084cf2c4fcb","page":"/home-for-the-holidays","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost","device":"mobile"}
+{"ts":"2026-12-13T08:44:33.312Z","event":"view","session_id":"a9e92d8b-5240-4839-a4e5-3eb9c54c3f29","page":"/home-for-the-holidays","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"ig_boost"}
