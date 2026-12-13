@@ -83,3 +83,4 @@
 {"ts":"2026-12-13T02:52:37.341Z","event":"view","session_id":"52a10243-b56d-4b25-9324-82c87146715d","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T02:52:37.339Z","event":"exit","session_id":"52a10243-b56d-4b25-9324-82c87146715d","page":"booking-lash/date","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-13T02:52:47.811Z","event":"exit","session_id":"52a10243-b56d-4b25-9324-82c87146715d","page":"booking-lash/time","duration_seconds":10,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-13T02:53:12.276Z","event":"view","session_id":"52a10243-b56d-4b25-9324-82c87146715d","page":"booking-lash/client-info","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
