@@ -365,3 +365,4 @@
 {"ts":"2026-12-14T03:22:47.984Z","event":"view","session_id":"927b01c1-1234-42ac-ab85-147bbce78cae","page":"booking-nail/time","duration_seconds":"","referrer":"","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
 {"ts":"2026-12-14T03:22:58.241Z","event":"exit","session_id":"927b01c1-1234-42ac-ab85-147bbce78cae","page":"booking-nail/time","duration_seconds":10,"referrer":"","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
 {"ts":"2026-12-14T03:55:02.574Z","event":"view","session_id":"55a7fdba-a442-401f-b7dd-52327e6186e4","page":"/professional-development","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-14T04:06:10.495Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
