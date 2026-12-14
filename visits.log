@@ -457,3 +457,4 @@
 {"ts":"2026-12-14T19:10:27.976Z","event":"view","session_id":"f79f913c-d8cf-4e2c-9c86-8d5262dc511b","page":"booking-hair/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-14T19:10:27.995Z","event":"exit","session_id":"f79f913c-d8cf-4e2c-9c86-8d5262dc511b","page":"booking-hair/date","duration_seconds":12,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-14T19:11:05.032Z","event":"exit","session_id":"f79f913c-d8cf-4e2c-9c86-8d5262dc511b","page":"booking-hair/time","duration_seconds":37,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-14T19:44:03.632Z","event":"view","session_id":"f824a52e-a608-4755-a361-f3f29e180e8f","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
