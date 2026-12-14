@@ -547,3 +547,4 @@
 {"ts":"2026-12-14T23:04:20.649Z","event":"view","session_id":"18b67fbd-20bf-44fb-8ec5-553ab0f4378f","page":"booking-hair/client-info","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-14T23:06:02.103Z","event":"view","session_id":"18b67fbd-20bf-44fb-8ec5-553ab0f4378f","page":"booking-hair/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-14T23:06:02.099Z","event":"exit","session_id":"18b67fbd-20bf-44fb-8ec5-553ab0f4378f","page":"booking-hair/client-info","duration_seconds":101,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-14T23:07:01.821Z","event":"exit","session_id":"18b67fbd-20bf-44fb-8ec5-553ab0f4378f","page":"booking-hair/waiver","duration_seconds":60,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
