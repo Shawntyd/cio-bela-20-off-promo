@@ -557,3 +557,4 @@
 {"ts":"2026-12-14T23:07:33.999Z","event":"exit","session_id":"18b67fbd-20bf-44fb-8ec5-553ab0f4378f","page":"booking-hair/deposit","duration_seconds":32,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-14T23:07:59.505Z","event":"deposit_paid","session_id":"18b67fbd-20bf-44fb-8ec5-553ab0f4378f","page":"booking-hair/deposit-paid","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-14T23:09:18.105Z","event":"exit","session_id":"1c59988d-64a3-4477-bc72-71a0e6ecae6e","page":"booking-nail/services-addons","duration_seconds":127,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-14T23:09:48.510Z","event":"view","session_id":"1c59988d-64a3-4477-bc72-71a0e6ecae6e","page":"booking-nail/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
