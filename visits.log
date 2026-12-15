@@ -1091,3 +1091,4 @@
 {"ts":"2026-12-15T22:45:07.136Z","event":"view","session_id":"315d2f0c-f7c0-4c1b-9879-7242d3ecc4ca","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"https://www.ciobelasalons.com/copy-of-nails-by-service","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T22:45:11.230Z","event":"view","session_id":"9833f38b-ca78-47e4-a2de-c35a87f45de0","page":"/blog","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T22:48:45.665Z","event":"view","session_id":"79200ce8-ae49-445e-b426-9cd50c71546a","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T22:48:50.311Z","event":"view","session_id":"79200ce8-ae49-445e-b426-9cd50c71546a","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
