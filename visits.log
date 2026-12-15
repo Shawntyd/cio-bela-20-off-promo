@@ -1008,3 +1008,4 @@
 {"ts":"2026-12-15T20:31:06.522Z","event":"exit","session_id":"4538bbab-e376-460b-bcc3-f2489d2e1d55","page":"booking-wax-svc/select-service","duration_seconds":9,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T20:31:06.569Z","event":"view","session_id":"4538bbab-e376-460b-bcc3-f2489d2e1d55","page":"booking-wax-svc/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T20:31:11.632Z","event":"exit","session_id":"4538bbab-e376-460b-bcc3-f2489d2e1d55","page":"booking-wax-svc/date","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T20:31:11.640Z","event":"view","session_id":"4538bbab-e376-460b-bcc3-f2489d2e1d55","page":"booking-wax-svc/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
