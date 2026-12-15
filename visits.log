@@ -803,3 +803,4 @@
 {"ts":"2026-12-15T17:45:38.645Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T17:45:42.059Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T17:48:09.555Z","event":"view","session_id":"fae1f6df-b4be-4dd2-b20f-aca9611f6fc2","page":"booking-nail-svc/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T17:48:19.078Z","event":"view","session_id":"fae1f6df-b4be-4dd2-b20f-aca9611f6fc2","page":"booking-nail-svc/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
