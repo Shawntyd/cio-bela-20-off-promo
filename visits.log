@@ -588,3 +588,4 @@
 {"ts":"2026-12-15T01:09:41.903Z","event":"view","session_id":"3208f620-e9e2-4fe2-9e97-b8bdf5d143ab","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T01:09:51.943Z","event":"view","session_id":"3208f620-e9e2-4fe2-9e97-b8bdf5d143ab","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T01:49:52.066Z","event":"view","session_id":"a03fde96-6fb1-427a-a999-f85e10eb20b6","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T01:49:58.659Z","event":"view","session_id":"a03fde96-6fb1-427a-a999-f85e10eb20b6","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
