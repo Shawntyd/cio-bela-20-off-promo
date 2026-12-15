@@ -1275,3 +1275,4 @@
 {"ts":"2026-12-15T23:53:11.072Z","event":"view","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:53:19.071Z","event":"exit","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/date","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:53:19.048Z","event":"view","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T23:53:37.089Z","event":"view","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/client-info","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
