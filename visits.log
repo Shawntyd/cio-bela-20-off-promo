@@ -1281,3 +1281,4 @@
 {"ts":"2026-12-15T23:54:22.230Z","event":"view","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:54:37.890Z","event":"view","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:54:37.874Z","event":"exit","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/waiver","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T23:55:47.850Z","event":"view","session_id":"8e7dbe7e-388f-4248-b83a-e12d496b6570","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
