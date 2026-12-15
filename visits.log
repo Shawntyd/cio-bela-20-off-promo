@@ -753,3 +753,4 @@
 {"ts":"2026-12-15T13:43:46.844Z","event":"exit","session_id":"ffe7e303-6209-4642-bc7d-f8f8e1d01c77","page":"booking-nail/waiver","duration_seconds":25,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T13:43:46.864Z","event":"view","session_id":"ffe7e303-6209-4642-bc7d-f8f8e1d01c77","page":"booking-nail/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T13:44:43.031Z","event":"exit","session_id":"ffe7e303-6209-4642-bc7d-f8f8e1d01c77","page":"booking-nail/deposit","duration_seconds":56,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T13:46:16.382Z","event":"view","session_id":"84ed31f3-c905-4d4b-bd38-e7729b40d643","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
