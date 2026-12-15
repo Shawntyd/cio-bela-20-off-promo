@@ -726,3 +726,4 @@
 {"ts":"2026-12-15T12:58:20.121Z","event":"exit","session_id":"3f0a7918-ae30-4862-b220-8ceaf9e461c3","page":"booking-nail-svc/date","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T12:58:20.151Z","event":"view","session_id":"3f0a7918-ae30-4862-b220-8ceaf9e461c3","page":"booking-nail-svc/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T12:58:31.506Z","event":"exit","session_id":"3f0a7918-ae30-4862-b220-8ceaf9e461c3","page":"booking-nail-svc/time","duration_seconds":11,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T12:58:31.524Z","event":"view","session_id":"3f0a7918-ae30-4862-b220-8ceaf9e461c3","page":"booking-nail-svc/select-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
