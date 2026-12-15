@@ -1266,3 +1266,4 @@
 {"ts":"2026-12-15T23:51:22.838Z","event":"exit","session_id":"0de81bcf-46f8-41be-8f7f-c16f125395c0","page":"booking-nail-svc/select-service","duration_seconds":12,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:51:37.620Z","event":"exit","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/date","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:51:40.008Z","event":"exit","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/services-addons","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T23:51:37.650Z","event":"view","session_id":"a42b8069-38c2-4dd0-ac48-5e044953174b","page":"booking-lash/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
