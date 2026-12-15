@@ -1201,3 +1201,4 @@
 {"ts":"2026-12-15T23:19:24.048Z","event":"view","session_id":"dd0f6eeb-2746-4589-9197-f4ac18bce625","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:20:51.864Z","event":"view","session_id":"03155604-052d-40c4-a536-a7c748bec942","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:20:56.736Z","event":"view","session_id":"03155604-052d-40c4-a536-a7c748bec942","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T23:21:04.664Z","event":"view","session_id":"03155604-052d-40c4-a536-a7c748bec942","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
