@@ -644,3 +644,4 @@
 {"ts":"2026-12-15T02:37:41.322Z","event":"exit","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/deposit","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T02:38:31.502Z","event":"deposit_paid","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/deposit-paid","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T02:38:44.578Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T02:38:52.931Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
