@@ -885,3 +885,4 @@
 {"ts":"2026-12-15T18:27:41.447Z","event":"view","session_id":"fae1f6df-b4be-4dd2-b20f-aca9611f6fc2","page":"booking-nail-svc/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T18:28:05.818Z","event":"exit","session_id":"fae1f6df-b4be-4dd2-b20f-aca9611f6fc2","page":"booking-nail-svc/waiver","duration_seconds":25,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T18:28:05.826Z","event":"view","session_id":"fae1f6df-b4be-4dd2-b20f-aca9611f6fc2","page":"booking-nail-svc/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T18:28:31.068Z","event":"view","session_id":"1da2db99-8462-44ae-8c27-d81d9a7b4c53","page":"/product-page/2-months-of-tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
