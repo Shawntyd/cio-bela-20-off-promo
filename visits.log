@@ -1140,3 +1140,4 @@
 {"ts":"2026-12-15T23:02:18.958Z","event":"view","session_id":"b58b6bc9-d9d3-4d9c-96e3-0a95957821b1","page":"booking-nail-svc/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:02:54.762Z","event":"exit","session_id":"b58b6bc9-d9d3-4d9c-96e3-0a95957821b1","page":"booking-nail-svc/date","duration_seconds":36,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T23:05:26.027Z","event":"view","session_id":"11b2ae45-a302-4b2e-9e66-38cab1e62f68","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T23:05:26.014Z","event":"view","session_id":"76b7833b-82cb-40e9-bc71-cd759d3dc2cf","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
