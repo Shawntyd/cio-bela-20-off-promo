@@ -1087,3 +1087,4 @@
 {"ts":"2026-12-15T22:41:02.746Z","event":"view","session_id":"c5abc6d0-6284-488d-a7cf-61960e4ec9c3","page":"booking-wax/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T22:41:02.733Z","event":"exit","session_id":"c5abc6d0-6284-488d-a7cf-61960e4ec9c3","page":"/booking/wax-by-artist","duration_seconds":32,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T22:41:54.779Z","event":"exit","session_id":"c5abc6d0-6284-488d-a7cf-61960e4ec9c3","page":"booking-wax/services-addons","duration_seconds":52,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T22:45:04.718Z","event":"view","session_id":"8d2329d0-6883-4cb3-a1db-576fcf501887","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
