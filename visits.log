@@ -1013,3 +1013,4 @@
 {"ts":"2026-12-15T20:31:14.921Z","event":"exit","session_id":"4538bbab-e376-460b-bcc3-f2489d2e1d55","page":"booking-wax-svc/time","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T20:38:40.952Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T20:58:00.450Z","event":"view","session_id":"23629147-0d12-4be6-b064-7fe8683bf775","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/hair-services","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T21:13:23.316Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
