@@ -711,3 +711,4 @@
 {"ts":"2026-12-15T08:26:54.099Z","event":"view","session_id":"84e753b1-a35a-4ff5-85bf-848081b3c946","page":"/permanent-jewelry","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T08:27:56.262Z","event":"view","session_id":"dfd7f974-7109-493c-b376-31a4169f20e7","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T08:28:46.004Z","event":"view","session_id":"15de1df4-4fa1-418b-b490-e91c0d279f10","page":"/waxing-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T08:28:55.034Z","event":"view","session_id":"5c268fe5-73f6-4f88-84d6-b3d62de97d32","page":"/waxing-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
