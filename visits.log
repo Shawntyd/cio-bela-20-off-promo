@@ -607,3 +607,4 @@
 {"ts":"2026-12-15T02:18:34.973Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T02:18:35.111Z","event":"exit","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/services-addons","duration_seconds":37,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T02:19:33.178Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T02:19:33.178Z","event":"exit","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/date","duration_seconds":58,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
