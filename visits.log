@@ -604,3 +604,4 @@
 {"ts":"2026-12-15T02:17:47.271Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"/booking/nail-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T02:17:57.574Z","event":"exit","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"/booking/nail-by-artist","duration_seconds":10,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-15T02:17:57.573Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-15T02:18:34.973Z","event":"view","session_id":"97899c93-e146-4aaa-b77a-05135ff22024","page":"booking-nail/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
