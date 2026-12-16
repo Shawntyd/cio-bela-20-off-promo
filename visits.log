@@ -1335,3 +1335,4 @@
 {"ts":"2026-12-16T04:35:31.571Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T04:49:33.674Z","event":"view","session_id":"45d922d6-0527-4f54-b616-e08170a705b9","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T04:52:23.073Z","event":"view","session_id":"5116f6eb-bd24-48ff-b90a-05d9726124f3","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-16T06:09:57.945Z","event":"view","session_id":"2e8549e6-c655-453d-9c33-5d17d2293e95","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
