@@ -1558,3 +1558,4 @@
 {"ts":"2026-12-16T22:01:19.088Z","event":"exit","session_id":"b3308a6d-2ffe-430c-b679-14892512ebdc","page":"booking-nail/date","duration_seconds":8,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T22:06:49.651Z","event":"view","session_id":"ac9ca2b6-e71d-45fa-97c4-80da0c92beef","page":"/contact-us","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T22:06:56.199Z","event":"view","session_id":"ac9ca2b6-e71d-45fa-97c4-80da0c92beef","page":"/contact-us","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-16T22:07:11.300Z","event":"view","session_id":"ac9ca2b6-e71d-45fa-97c4-80da0c92beef","page":"/contact-us","duration_seconds":"","referrer":"https://www.ciobelasalons.com/contact-us","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
