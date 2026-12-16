@@ -1358,3 +1358,4 @@
 {"ts":"2026-12-16T06:54:06.651Z","event":"view","session_id":"9e831a5a-be38-4298-a212-516dbd53f1c2","page":"booking-nail-svc/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T06:54:46.526Z","event":"exit","session_id":"9e831a5a-be38-4298-a212-516dbd53f1c2","page":"booking-nail-svc/deposit","duration_seconds":40,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T06:54:46.541Z","event":"deposit_paid","session_id":"9e831a5a-be38-4298-a212-516dbd53f1c2","page":"booking-nail-svc/deposit-paid","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-16T07:09:23.185Z","event":"view","session_id":"35b1f2ab-74cf-4edc-ac07-aeb6249d2576","page":"/copy-of-nails-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
