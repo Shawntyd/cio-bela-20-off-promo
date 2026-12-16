@@ -1447,3 +1447,4 @@
 {"ts":"2026-12-16T14:47:17.666Z","event":"exit","session_id":"ff40293c-61b2-4144-8a91-d8d1b6af8b83","page":"booking-nail-svc/select-service","duration_seconds":20,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T15:21:17.555Z","event":"view","session_id":"0386ff82-4099-45b5-b66f-9a29728b4aee","page":"/wax-services","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T15:35:42.461Z","event":"view","session_id":"3aa2c7b0-40a4-4eb3-9667-cf912de009d9","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-16T15:51:36.842Z","event":"view","session_id":"87ec4a10-65e8-4a06-9241-380a6a8763ff","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
