@@ -1296,3 +1296,4 @@
 {"ts":"2026-12-16T00:59:29.676Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T01:21:41.582Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-16T01:21:46.833Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-16T01:40:47.275Z","event":"view","session_id":"08d5d208-fe57-4b2f-abee-d9aa78e79520","page":"/","duration_seconds":"","referrer":"https://facebook.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"120252754956020383"}
