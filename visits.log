@@ -1685,3 +1685,4 @@
 {"ts":"2026-12-17T16:55:18.987Z","event":"exit","session_id":"eddec2c5-a85a-4ef9-b7d1-77027a180731","page":"booking-nail-svc/time","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T16:55:16.597Z","event":"view","session_id":"eddec2c5-a85a-4ef9-b7d1-77027a180731","page":"booking-nail-svc/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T16:55:16.569Z","event":"exit","session_id":"eddec2c5-a85a-4ef9-b7d1-77027a180731","page":"booking-nail-svc/date","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-17T16:55:32.605Z","event":"view","session_id":"95d7b407-b694-465a-8843-b3126bfcd658","page":"/russian-manicure-the-woodlands","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
