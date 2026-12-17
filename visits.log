@@ -1742,3 +1742,4 @@
 {"ts":"2026-12-17T20:18:23.555Z","event":"view","session_id":"33d9706f-33b7-430e-b1cb-194a0aed3084","page":"booking-hair/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T20:18:23.538Z","event":"exit","session_id":"33d9706f-33b7-430e-b1cb-194a0aed3084","page":"/booking/hair-by-artist","duration_seconds":23,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T20:18:30.962Z","event":"exit","session_id":"33d9706f-33b7-430e-b1cb-194a0aed3084","page":"booking-hair/services-addons","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-17T20:33:27.989Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
