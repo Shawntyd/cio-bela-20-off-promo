@@ -1629,3 +1629,4 @@
 {"ts":"2026-12-17T13:10:00.168Z","event":"view","session_id":"f747f1a9-5d9a-4f4c-88cc-54d4fea00c7a","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T14:14:07.163Z","event":"view","session_id":"fd176ee6-41cd-40bd-86a6-4430bc971ec8","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T14:14:20.651Z","event":"view","session_id":"baac2828-f70f-4f02-ad0c-d6539d2d638e","page":"/professional-development","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-17T14:15:53.295Z","event":"view","session_id":"baac2828-f70f-4f02-ad0c-d6539d2d638e","page":"/join-our-team","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
