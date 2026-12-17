@@ -1623,3 +1623,4 @@
 {"ts":"2026-12-17T08:07:38.412Z","event":"exit","session_id":"450626ae-59a8-41e8-85a8-b611c161aa54","page":"booking-nail-svc/select-service","duration_seconds":24,"referrer":"","utm_source":"meta","utm_medium":"paid","utm_campaign":"december_2026","utm_content":"russian_reel"}
 {"ts":"2026-12-17T08:22:51.111Z","event":"view","session_id":"474ed53c-b12e-4668-b076-d8d9aa98c18d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T09:17:15.371Z","event":"view","session_id":"ddb1efd6-e259-48a0-bc32-fadc1c934c89","page":"/copy-of-nails-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-17T09:17:17.823Z","event":"view","session_id":"ddb1efd6-e259-48a0-bc32-fadc1c934c89","page":"/copy-of-nails-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
