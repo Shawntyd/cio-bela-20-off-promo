@@ -1841,3 +1841,4 @@
 {"ts":"2026-12-18T00:46:26.973Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T01:02:11.080Z","event":"view","session_id":"fe156fa6-60c1-4a1e-ba93-6635183be310","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T01:02:13.702Z","event":"view","session_id":"fe156fa6-60c1-4a1e-ba93-6635183be310","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-18T01:02:17.280Z","event":"view","session_id":"fe156fa6-60c1-4a1e-ba93-6635183be310","page":"/1eyelashextensionsthewoodland-stx","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
