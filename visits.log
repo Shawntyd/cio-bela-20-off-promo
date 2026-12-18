@@ -1939,3 +1939,4 @@
 {"ts":"2026-12-18T20:07:27.452Z","event":"view","session_id":"32f53238-b081-4e25-83a6-18450ca92ef9","page":"booking-lash/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T20:07:27.455Z","event":"exit","session_id":"32f53238-b081-4e25-83a6-18450ca92ef9","page":"/booking/lash-by-artist","duration_seconds":13,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T20:07:47.753Z","event":"view","session_id":"32f53238-b081-4e25-83a6-18450ca92ef9","page":"booking-lash/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-18T20:07:47.766Z","event":"exit","session_id":"32f53238-b081-4e25-83a6-18450ca92ef9","page":"booking-lash/services-addons","duration_seconds":20,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
