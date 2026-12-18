@@ -1814,3 +1814,4 @@
 {"ts":"2026-12-17T23:42:29.983Z","event":"view","session_id":"eafa6adc-8004-4570-bd7a-f1fd113778aa","page":"booking-wax/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-17T23:42:29.955Z","event":"exit","session_id":"eafa6adc-8004-4570-bd7a-f1fd113778aa","page":"booking-wax/services-addons","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T00:16:34.916Z","event":"view","session_id":"7f272c08-05e6-417d-af96-0c7a8a3dd278","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-18T00:16:34.923Z","event":"view","session_id":"7f272c08-05e6-417d-af96-0c7a8a3dd278","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
