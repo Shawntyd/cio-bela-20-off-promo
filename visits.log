@@ -1849,3 +1849,4 @@
 {"ts":"2026-12-18T01:32:45.365Z","event":"view","session_id":"ade1d55e-f377-4f77-b4d3-b820549e5dd5","page":"/product-page/1-tanning-session","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T01:36:14.682Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-18T01:45:02.801Z","event":"view","session_id":"d9c822ff-a46e-4b46-bfe3-026304b56849","page":"/russian-manicure-the-woodlands","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_202625%","utm_content":""}
+{"ts":"2026-12-18T01:58:10.688Z","event":"view","session_id":"5034dbbc-a12f-4ea8-a30f-a2c5dbfa20f0","page":"/night-life","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
