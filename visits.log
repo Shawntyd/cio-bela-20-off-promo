@@ -2048,3 +2048,4 @@
 {"ts":"2026-12-19T05:25:24.287Z","event":"view","session_id":"c9bb318e-d162-4fb3-8ca0-efed32f3e55e","page":"/waxing-scheduling-pricing-strategy","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T05:25:25.055Z","event":"exit","session_id":"1fbc7aac-924a-41bb-bb8c-78bfa5bb0295","page":"/","duration_seconds":12,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T05:25:28.405Z","event":"exit","session_id":"a3edfc32-f084-46af-88f8-ded16a318133","page":"/wax-services-selection","duration_seconds":11,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-19T05:26:51.339Z","event":"view","session_id":"f2428356-3240-42cd-8efa-6a95d220b708","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
