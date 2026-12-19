@@ -2042,3 +2042,4 @@
 {"ts":"2026-12-19T05:24:07.043Z","event":"exit","session_id":"45c177fb-bf4e-4153-b015-1b006d0139d3","page":"/copy-of-promotions","duration_seconds":9,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T05:24:02.152Z","event":"exit","session_id":"78f62f19-dcb4-4c31-946d-67944bce9c2b","page":"/memberships","duration_seconds":14,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T05:24:06.394Z","event":"view","session_id":"45c177fb-bf4e-4153-b015-1b006d0139d3","page":"/copy-of-promotions","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-19T05:24:07.347Z","event":"exit","session_id":"ec3c9f8f-838f-46b5-a4b1-c6097553debd","page":"/inquiry-services-page","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
