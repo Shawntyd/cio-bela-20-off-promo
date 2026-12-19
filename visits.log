@@ -1986,3 +1986,4 @@
 {"ts":"2026-12-19T01:17:47.025Z","event":"view","session_id":"a5aaa775-c118-4437-a026-eca6dd33116f","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T01:18:42.792Z","event":"view","session_id":"29aa4269-b443-405d-b122-44145993ab44","page":"/tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T01:19:02.056Z","event":"view","session_id":"dde7e8af-c4fe-4108-817b-b9b9b3f82a8c","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-19T01:19:20.348Z","event":"view","session_id":"57c27c14-a9e3-46c2-a3f1-df3a19edee8b","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
