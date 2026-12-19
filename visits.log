@@ -2045,3 +2045,4 @@
 {"ts":"2026-12-19T05:24:07.347Z","event":"exit","session_id":"ec3c9f8f-838f-46b5-a4b1-c6097553debd","page":"/inquiry-services-page","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T05:25:11.356Z","event":"view","session_id":"33778395-7712-4432-8e7f-8097aef41698","page":"/nail-services-cio-bela","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T05:25:22.235Z","event":"view","session_id":"1fbc7aac-924a-41bb-bb8c-78bfa5bb0295","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-19T05:25:24.287Z","event":"view","session_id":"c9bb318e-d162-4fb3-8ca0-efed32f3e55e","page":"/waxing-scheduling-pricing-strategy","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
