@@ -2113,3 +2113,4 @@
 {"ts":"2026-12-19T17:17:12.624Z","event":"view","session_id":"c54ea78c-6908-4cb0-a8b8-695b11835f46","page":"booking-wax-svc/waiver","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T17:18:01.819Z","event":"view","session_id":"c54ea78c-6908-4cb0-a8b8-695b11835f46","page":"booking-wax-svc/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T17:18:01.824Z","event":"exit","session_id":"c54ea78c-6908-4cb0-a8b8-695b11835f46","page":"booking-wax-svc/waiver","duration_seconds":49,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-19T17:19:11.401Z","event":"exit","session_id":"c54ea78c-6908-4cb0-a8b8-695b11835f46","page":"booking-wax-svc/deposit","duration_seconds":70,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
