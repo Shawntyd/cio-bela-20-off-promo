@@ -2001,3 +2001,4 @@
 {"ts":"2026-12-19T02:38:02.230Z","event":"view","session_id":"dd62f072-3e61-464b-a7e1-6f1b15f29d39","page":"booking-hair/services-addons","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T02:38:02.202Z","event":"exit","session_id":"dd62f072-3e61-464b-a7e1-6f1b15f29d39","page":"/booking/hair-by-artist","duration_seconds":22,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-19T02:38:26.786Z","event":"exit","session_id":"dd62f072-3e61-464b-a7e1-6f1b15f29d39","page":"booking-hair/services-addons","duration_seconds":25,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-19T02:43:46.884Z","event":"view","session_id":"36e54f86-800c-4a49-9364-102702073f57","page":"/waxing-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
