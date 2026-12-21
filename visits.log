@@ -2394,3 +2394,4 @@
 {"ts":"2026-12-21T04:45:37.085Z","event":"view","session_id":"40fe7ac8-d209-4c96-be73-c81bdf7337f4","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T04:54:25.742Z","event":"view","session_id":"fde5dd99-d171-4004-8fcc-4f91d17c5cfe","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T04:54:33.277Z","event":"view","session_id":"fde5dd99-d171-4004-8fcc-4f91d17c5cfe","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-21T04:55:08.053Z","event":"view","session_id":"fde5dd99-d171-4004-8fcc-4f91d17c5cfe","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
