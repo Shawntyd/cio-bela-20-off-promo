@@ -2497,3 +2497,4 @@
 {"ts":"2026-12-21T18:13:10.309Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T18:13:12.565Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T18:30:50.423Z","event":"view","session_id":"d16ab7ad-cc4b-4a7a-804e-22441fb7c19e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-21T18:50:34.944Z","event":"view","session_id":"f18a4b8d-c0fc-4b97-a103-656dbd0462e5","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
