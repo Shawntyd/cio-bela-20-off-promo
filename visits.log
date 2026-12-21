@@ -2412,3 +2412,4 @@
 {"ts":"2026-12-21T07:59:43.310Z","event":"view","session_id":"0b57aba5-856c-419b-8db1-1e3f55cd2d57","page":"/waxing-by-service","duration_seconds":"","referrer":"https://www.ciobelasalons.com/waxing-by-service","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T07:59:43.246Z","event":"view","session_id":"42d8de78-68f0-438e-8e66-13ec31f8f5c7","page":"booking-wax-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T08:48:46.616Z","event":"view","session_id":"e422947b-ee5c-4438-9701-5f230aa6ff78","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-21T08:48:54.447Z","event":"view","session_id":"d4b1a61f-cd9b-4c1b-9b20-aa1be5ab0373","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
