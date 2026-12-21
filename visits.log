@@ -2424,3 +2424,4 @@
 {"ts":"2026-12-21T09:41:36.662Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T09:41:49.315Z","event":"view","session_id":"054b126c-d255-40c0-b3d2-ecaec69a327a","page":"/wax-list","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-21T11:30:43.559Z","event":"view","session_id":"e2096ac6-7dc0-43d7-82a5-2c273a0c9e8e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-21T11:30:50.896Z","event":"view","session_id":"e2096ac6-7dc0-43d7-82a5-2c273a0c9e8e","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
