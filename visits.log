@@ -2713,3 +2713,4 @@
 {"ts":"2026-12-22T22:26:40.729Z","event":"exit","session_id":"b438048b-38d3-4ca4-bb41-9f7b78195d46","page":"booking-hair/services-addons","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-22T22:27:14.643Z","event":"view","session_id":"922b1528-a837-4726-ad67-2217830800d0","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-22T22:27:16.752Z","event":"view","session_id":"922b1528-a837-4726-ad67-2217830800d0","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-22T22:27:36.296Z","event":"view","session_id":"b438048b-38d3-4ca4-bb41-9f7b78195d46","page":"booking-hair/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
