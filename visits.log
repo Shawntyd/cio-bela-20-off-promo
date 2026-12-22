@@ -2552,3 +2552,4 @@
 {"ts":"2026-12-22T01:07:09.761Z","event":"exit","session_id":"0e9401da-57d8-49d2-9571-47c547e319d6","page":"/booking/wax-by-artist","duration_seconds":28,"referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-22T01:07:09.811Z","event":"view","session_id":"0e9401da-57d8-49d2-9571-47c547e319d6","page":"booking-wax/services-addons","duration_seconds":"","referrer":"","utm_source":"ig","utm_medium":"social","utm_campaign":"","utm_content":"link_in_bio"}
 {"ts":"2026-12-22T01:07:15.201Z","event":"view","session_id":"7bd9f6be-440d-458e-97e7-8c439a40ee4f","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-22T01:07:33.839Z","event":"view","session_id":"7bd9f6be-440d-458e-97e7-8c439a40ee4f","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
