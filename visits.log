@@ -2826,3 +2826,4 @@
 {"ts":"2026-12-23T17:03:27.343Z","event":"view","session_id":"83793805-622d-4b63-aefe-b3b3bdbe478d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T17:29:30.286Z","event":"view","session_id":"6ffa4a20-a367-4212-8499-f3e6ac6c606f","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T17:29:33.260Z","event":"view","session_id":"4a2d47a8-355f-4be3-bbc6-0a22ace09bb5","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-23T17:29:34.696Z","event":"view","session_id":"6ffa4a20-a367-4212-8499-f3e6ac6c606f","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
