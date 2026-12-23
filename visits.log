@@ -2842,3 +2842,4 @@
 {"ts":"2026-12-23T19:48:17.635Z","event":"view","session_id":"56cef3e1-d491-4889-88ce-270f0b5e8b40","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T19:48:42.763Z","event":"exit","session_id":"56cef3e1-d491-4889-88ce-270f0b5e8b40","page":"booking-nail-svc/select-service","duration_seconds":25,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T19:48:42.725Z","event":"view","session_id":"56cef3e1-d491-4889-88ce-270f0b5e8b40","page":"booking-nail-svc/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-23T20:54:03.824Z","event":"view","session_id":"1caf40cc-ea8a-4d9d-83f8-be0cd3e3f366","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
