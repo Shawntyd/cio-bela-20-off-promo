@@ -2793,3 +2793,4 @@
 {"ts":"2026-12-23T06:01:54.091Z","event":"exit","session_id":"c2c92231-2b49-40ec-b797-eeffeaf5c4a5","page":"booking-nail-svc/select-service","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T09:52:17.540Z","event":"view","session_id":"3a7b6b65-0765-4810-8d9f-403e8a0ee688","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T11:13:21.660Z","event":"view","session_id":"30f5c139-65bc-4ed9-abf7-faa68ba44a74","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-23T11:14:56.168Z","event":"view","session_id":"779a0e0f-dd56-498e-96d1-9b3c319b342e","page":"/artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
