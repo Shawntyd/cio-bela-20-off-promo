@@ -2879,3 +2879,4 @@
 {"ts":"2026-12-23T21:41:56.632Z","event":"view","session_id":"7a9d9223-0857-4a52-8076-3d790f6d1d99","page":"booking-hair/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T21:42:23.070Z","event":"exit","session_id":"7a9d9223-0857-4a52-8076-3d790f6d1d99","page":"booking-hair/date","duration_seconds":27,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T21:43:23.749Z","event":"view","session_id":"a47a141b-c22e-442d-bdc5-f1581d771948","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-23T21:43:28.268Z","event":"view","session_id":"9a8049dc-c677-4c71-b768-5acb8b25fe58","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
