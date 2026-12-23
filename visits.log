@@ -2811,3 +2811,4 @@
 {"ts":"2026-12-23T15:10:00.556Z","event":"view","session_id":"d2afdaa4-3cca-4ba5-ab30-b5a36af68dca","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T15:10:38.566Z","event":"view","session_id":"d2afdaa4-3cca-4ba5-ab30-b5a36af68dca","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T15:11:06.754Z","event":"view","session_id":"d2afdaa4-3cca-4ba5-ab30-b5a36af68dca","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/nail-salon-the-woodlands","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-23T15:26:12.762Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
