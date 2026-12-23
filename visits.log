@@ -2817,3 +2817,4 @@
 {"ts":"2026-12-23T15:41:06.317Z","event":"view","session_id":"6b201b1a-a810-4639-8943-79fbf1002f9e","page":"/","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T15:41:44.861Z","event":"view","session_id":"5cf0f14a-3ead-46a0-ad7c-d1b008b7b87b","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-23T15:42:16.210Z","event":"view","session_id":"5cf0f14a-3ead-46a0-ad7c-d1b008b7b87b","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-23T15:42:26.806Z","event":"view","session_id":"5cf0f14a-3ead-46a0-ad7c-d1b008b7b87b","page":"/contact-us","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
