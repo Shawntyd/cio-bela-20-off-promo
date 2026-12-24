@@ -2973,3 +2973,4 @@
 {"ts":"2026-12-24T16:53:16.894Z","event":"view","session_id":"47796ec1-d6cc-49ad-a82a-8a0d1adafc75","page":"booking-wax-svc/select-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T16:53:16.889Z","event":"exit","session_id":"47796ec1-d6cc-49ad-a82a-8a0d1adafc75","page":"booking-wax-svc/time","duration_seconds":20,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T17:07:42.182Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-24T17:16:49.852Z","event":"holiday_open","session_id":"4a486498-a65d-406e-b1d8-c50c39fde37d","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"sms","utm_medium":"text","utm_campaign":"december_2026","utm_content":"","device":"mobile"}
