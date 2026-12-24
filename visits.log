@@ -2889,3 +2889,4 @@
 {"ts":"2026-12-24T02:54:13.487Z","event":"view","session_id":"32a6dd99-0ad7-4e7d-bb92-7332e474e60e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T02:54:16.965Z","event":"view","session_id":"32a6dd99-0ad7-4e7d-bb92-7332e474e60e","page":"/memberships","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T02:54:56.157Z","event":"view","session_id":"32a6dd99-0ad7-4e7d-bb92-7332e474e60e","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/memberships","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-24T02:55:15.711Z","event":"view","session_id":"32a6dd99-0ad7-4e7d-bb92-7332e474e60e","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
