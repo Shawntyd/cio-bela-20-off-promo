@@ -3029,3 +3029,4 @@
 {"ts":"2026-12-24T21:34:41.500Z","event":"view","session_id":"f5f4f90b-58bc-4fbb-bf33-b59df7c7f4c4","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T21:34:41.775Z","event":"view","session_id":"f51dccbf-7b83-4221-b5b0-2e26e1047acc","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T21:36:46.039Z","event":"view","session_id":"5f895abc-2256-4d02-9970-6f3fd950f448","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-24T21:41:45.661Z","event":"view","session_id":"4316bdff-d195-4d33-b5fa-550b5e075811","page":"/copy-of-artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
