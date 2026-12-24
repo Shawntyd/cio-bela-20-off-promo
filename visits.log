@@ -3025,3 +3025,4 @@
 {"ts":"2026-12-24T20:52:11.621Z","event":"exit","session_id":"3e56be62-a234-456d-9e9d-4b7c8111de94","page":"booking-nail-svc/deposit","duration_seconds":22,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T21:07:08.336Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-24T21:07:30.989Z","event":"view","session_id":"3da3522d-47b0-4f4e-9752-b6ae17755fae","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-24T21:33:53.472Z","event":"view","session_id":"df480e95-118e-4104-bd65-17169413c5a1","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
