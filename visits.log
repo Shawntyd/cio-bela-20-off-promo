@@ -3099,3 +3099,4 @@
 {"ts":"2026-12-25T19:35:29.120Z","event":"view","session_id":"7147d105-6e52-47e3-87fa-40e68ea2c7ba","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T19:35:31.990Z","event":"view","session_id":"7147d105-6e52-47e3-87fa-40e68ea2c7ba","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T19:35:47.143Z","event":"view","session_id":"2fc890aa-b8b0-4727-a456-5c00a874bc1f","page":"/waxing-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-25T19:35:49.781Z","event":"view","session_id":"2fc890aa-b8b0-4727-a456-5c00a874bc1f","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
