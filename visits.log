@@ -3098,3 +3098,4 @@
 {"ts":"2026-12-25T19:35:15.788Z","event":"view","session_id":"22ba78f3-cb09-49f8-be4e-40dc85412244","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T19:35:29.120Z","event":"view","session_id":"7147d105-6e52-47e3-87fa-40e68ea2c7ba","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T19:35:31.990Z","event":"view","session_id":"7147d105-6e52-47e3-87fa-40e68ea2c7ba","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-25T19:35:47.143Z","event":"view","session_id":"2fc890aa-b8b0-4727-a456-5c00a874bc1f","page":"/waxing-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
