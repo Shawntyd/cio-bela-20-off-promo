@@ -3053,3 +3053,4 @@
 {"ts":"2026-12-25T00:46:22.154Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T01:13:44.144Z","event":"view","session_id":"18cc8faf-4691-4d4f-8fa5-d6ae84c395c7","page":"/","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T02:02:07.144Z","event":"view","session_id":"605e25bb-74b1-45bf-8739-c60eb0bb286b","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-25T02:48:49.579Z","event":"view","session_id":"c35c458c-fad1-41b7-a48d-36570c818a07","page":"/contact-us","duration_seconds":"","referrer":"https://www.ciobelasalons.com/contact-us","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
