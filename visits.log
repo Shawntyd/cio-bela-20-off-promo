@@ -3102,3 +3102,4 @@
 {"ts":"2026-12-25T19:35:49.781Z","event":"view","session_id":"2fc890aa-b8b0-4727-a456-5c00a874bc1f","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T19:36:05.885Z","event":"view","session_id":"08a98b23-afc1-4489-a975-2040f09088c8","page":"/lash-artist-portal","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-25T19:36:16.635Z","event":"view","session_id":"392b7e20-d3ba-436b-b554-d70c4fa40f22","page":"/nail-artist-portal","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-25T19:36:32.450Z","event":"view","session_id":"217918c9-5a51-4c83-859e-e5cc47eee6de","page":"/shop","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
