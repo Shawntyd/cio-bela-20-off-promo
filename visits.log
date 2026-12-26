@@ -3161,3 +3161,4 @@
 {"ts":"2026-12-26T10:22:07.312Z","event":"view","session_id":"ab398081-e37c-461c-9afe-40973c9e3ca5","page":"/hair-services","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T10:26:02.142Z","event":"view","session_id":"431033e1-7555-4378-874c-0146b94e73b7","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T10:26:07.312Z","event":"view","session_id":"431033e1-7555-4378-874c-0146b94e73b7","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-26T10:26:09.240Z","event":"view","session_id":"431033e1-7555-4378-874c-0146b94e73b7","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
