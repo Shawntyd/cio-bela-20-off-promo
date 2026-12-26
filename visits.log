@@ -3222,3 +3222,4 @@
 {"ts":"2026-12-26T21:02:23.169Z","event":"holiday_scroll","session_id":"1593cfe3-4332-4a93-b8a1-ead43e922482","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":"","depth":"50","device":"desktop"}
 {"ts":"2026-12-26T21:12:11.176Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T21:26:53.758Z","event":"view","session_id":"cff8a316-2a83-44f6-a61f-95d96a4d00ad","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-26T21:27:13.144Z","event":"view","session_id":"5d48d394-63f5-4bba-83a7-24aaa84d2ed2","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
