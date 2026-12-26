@@ -3191,3 +3191,4 @@
 {"ts":"2026-12-26T17:00:52.425Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T17:30:32.727Z","event":"view","session_id":"f9153fb5-5aa3-4bd4-9644-43fc17f92f90","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T17:36:33.505Z","event":"view","session_id":"1a6bef59-443a-4f00-afb4-c2a12d94a10a","page":"/product-page/1-tanning-session","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-26T17:36:33.509Z","event":"view","session_id":"1a6bef59-443a-4f00-afb4-c2a12d94a10a","page":"/product-page/1-tanning-session","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
