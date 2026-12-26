@@ -3194,3 +3194,4 @@
 {"ts":"2026-12-26T17:36:33.509Z","event":"view","session_id":"1a6bef59-443a-4f00-afb4-c2a12d94a10a","page":"/product-page/1-tanning-session","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T18:04:30.130Z","event":"view","session_id":"7f3fbfb0-cb80-40a3-917c-21dea7ffcd3c","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T18:06:41.353Z","event":"view","session_id":"db43f903-86aa-4898-bcb9-c35f42e0203c","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-26T18:06:45.018Z","event":"view","session_id":"db43f903-86aa-4898-bcb9-c35f42e0203c","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
