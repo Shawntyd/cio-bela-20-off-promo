@@ -3166,3 +3166,4 @@
 {"ts":"2026-12-26T10:26:16.438Z","event":"view","session_id":"9de7ab0e-4d2a-4e10-a1ec-0972fb907698","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T12:37:41.373Z","event":"view","session_id":"ad5573bb-a796-4c94-a5f4-1b6f6c23a2d2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T12:37:41.960Z","event":"view","session_id":"ad5573bb-a796-4c94-a5f4-1b6f6c23a2d2","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-26T13:19:02.537Z","event":"view","session_id":"fcebb32e-ceb2-466b-a596-3c6e86a4e096","page":"/internal-links","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
