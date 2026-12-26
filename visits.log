@@ -3213,3 +3213,4 @@
 {"ts":"2026-12-26T20:49:36.618Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T21:02:01.570Z","event":"view","session_id":"e60552dc-db71-46cf-8133-9cd9487aecdd","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T21:02:01.627Z","event":"holiday_open","session_id":"93d4ba8e-5889-4b9a-9857-a0f723046a4c","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":"","device":"desktop"}
+{"ts":"2026-12-26T21:02:13.105Z","event":"holiday_open","session_id":"1593cfe3-4332-4a93-b8a1-ead43e922482","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":"","device":"desktop"}
