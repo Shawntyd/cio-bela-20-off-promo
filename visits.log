@@ -3185,3 +3185,4 @@
 {"ts":"2026-12-26T16:41:02.372Z","event":"view","session_id":"4e7f198f-4b8d-47b6-80e5-f89ffff4efc3","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T16:48:07.062Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-26T16:56:51.849Z","event":"view","session_id":"20d1b5cc-4ee9-4315-96fa-4cf2f52229af","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-26T16:56:54.292Z","event":"view","session_id":"20d1b5cc-4ee9-4315-96fa-4cf2f52229af","page":"/contact-us","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
