@@ -3284,3 +3284,4 @@
 {"ts":"2026-12-27T06:12:07.703Z","event":"view","session_id":"f31c248d-d814-47f7-a3f7-6a1bbd2e8323","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-27T06:12:21.198Z","event":"exit","session_id":"f31c248d-d814-47f7-a3f7-6a1bbd2e8323","page":"/booking/wax-by-artist","duration_seconds":13,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-27T06:35:05.320Z","event":"view","session_id":"7fa4b998-96eb-4f67-baf7-8a935c0a5b73","page":"/nail-salon-the-woodlands","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-27T06:37:34.705Z","event":"view","session_id":"0eedddbf-52c8-4dbe-b019-bd330106aef2","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
