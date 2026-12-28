@@ -127,3 +127,4 @@
 {"ts":"2026-12-28T15:02:00.215Z","event":"exit","session_id":"7b179217-79ac-4d56-8ca7-4192955dbf6d","page":"booking-wax/services-addons","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T15:02:00.216Z","event":"view","session_id":"7b179217-79ac-4d56-8ca7-4192955dbf6d","page":"booking-wax/date","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T15:02:04.734Z","event":"exit","session_id":"7b179217-79ac-4d56-8ca7-4192955dbf6d","page":"booking-wax/date","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-28T15:02:04.735Z","event":"view","session_id":"7b179217-79ac-4d56-8ca7-4192955dbf6d","page":"booking-wax/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
