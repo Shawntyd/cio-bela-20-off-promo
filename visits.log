@@ -7,3 +7,4 @@
 {"ts":"2026-12-28T02:40:03.796Z","event":"view","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T02:40:08.627Z","event":"view","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T02:40:09.022Z","event":"view","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-28T02:40:13.126Z","event":"exit","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/booking/lash-by-artist","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
