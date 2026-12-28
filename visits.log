@@ -254,3 +254,4 @@
 {"ts":"2026-12-28T22:48:40.115Z","event":"view","session_id":"de1a4a97-65a6-4daf-af99-7bb6cff1f2cc","page":"/aveda-career-fair","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T22:48:50.092Z","event":"view","session_id":"28939202-3325-44ce-a917-cdfcb5b7b620","page":"/memberships","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T22:49:25.604Z","event":"view","session_id":"a565b5a5-5945-4df3-b94f-c369579862e5","page":"/promotions","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-28T22:49:46.453Z","event":"view","session_id":"c55605b8-b0f0-4466-b892-48c5c876c459","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
