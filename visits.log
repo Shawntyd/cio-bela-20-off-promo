@@ -262,3 +262,4 @@
 {"ts":"2026-12-28T22:50:51.728Z","event":"view","session_id":"8b2f6c5a-88c3-4f29-8e26-d0a3fe91f32c","page":"/about","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T22:50:51.790Z","event":"view","session_id":"532bc130-b23b-47b0-bed8-0b8f1469dae5","page":"/shop-1","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T22:50:58.186Z","event":"view","session_id":"8b2f6c5a-88c3-4f29-8e26-d0a3fe91f32c","page":"/about","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-28T22:51:03.475Z","event":"view","session_id":"d30a0065-f7f5-4330-99ea-7e934e2dd2f7","page":"/artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
