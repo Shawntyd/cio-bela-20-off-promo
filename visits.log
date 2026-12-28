@@ -4,3 +4,4 @@
 {"ts":"2026-12-28T02:39:57.088Z","event":"view","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T02:40:01.837Z","event":"exit","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/booking/hair-by-artist","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T02:40:03.043Z","event":"view","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-28T02:40:03.796Z","event":"view","session_id":"a33f4087-c080-47cd-a1db-bfbd4c08f391","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
