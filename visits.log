@@ -105,3 +105,4 @@
 {"ts":"2026-12-28T14:22:20.286Z","event":"view","session_id":"d7599822-cb2c-44a3-8b8b-26b50464c880","page":"/booking/wax-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T14:22:22.484Z","event":"exit","session_id":"d7599822-cb2c-44a3-8b8b-26b50464c880","page":"/booking/wax-by-artist","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-28T14:22:20.378Z","event":"view","session_id":"d7599822-cb2c-44a3-8b8b-26b50464c880","page":"/waxing-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-28T14:23:23.800Z","event":"view","session_id":"79139c85-8963-494d-a9ac-12b0d7ed517c","page":"/","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
