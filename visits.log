@@ -406,3 +406,4 @@
 {"ts":"2026-12-29T15:38:22.838Z","event":"view","session_id":"e4102b63-3d0e-4185-b8bb-61e661f50f00","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/book-lashes","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T15:40:12.325Z","event":"view","session_id":"785fb640-b722-4235-b989-f76dd0642735","page":"/book-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T15:40:12.307Z","event":"view","session_id":"00ba364e-9dc9-40d6-9113-c1d0f4978e99","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-29T15:40:15.621Z","event":"exit","session_id":"00ba364e-9dc9-40d6-9113-c1d0f4978e99","page":"/booking/lash-by-artist","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
