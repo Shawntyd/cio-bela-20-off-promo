@@ -567,3 +567,4 @@
 {"ts":"2026-12-29T20:24:50.884Z","event":"view","session_id":"817c15c7-49cd-449c-b385-d0065b7af6ca","page":"/lash-artist-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T20:28:27.851Z","event":"view","session_id":"a8503328-69c8-46ce-b637-a498ae7a01a4","page":"/","duration_seconds":"","referrer":"https://l.instagram.com/","utm_source":"instagram","utm_medium":"social","utm_campaign":"bio_link","utm_content":"link_in_bio"}
 {"ts":"2026-12-29T20:49:55.410Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-29T22:14:46.348Z","event":"view","session_id":"d391861d-678f-4d45-a8c6-fe0e8f635417","page":"/contact-us","duration_seconds":"","referrer":"https://www.ciobelasalons.com/contact-us","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
