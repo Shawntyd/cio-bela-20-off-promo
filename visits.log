@@ -315,3 +315,4 @@
 {"ts":"2026-12-29T02:22:19.715Z","event":"view","session_id":"bf4a5dec-0999-41f8-99bf-8b93fb749341","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T02:22:36.001Z","event":"exit","session_id":"bf4a5dec-0999-41f8-99bf-8b93fb749341","page":"/booking/hair-by-artist","duration_seconds":16,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T03:00:29.848Z","event":"view","session_id":"2ff537c0-40ae-4159-b53f-56ca8d1c0a92","page":"/copy-of-artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-29T03:00:44.282Z","event":"view","session_id":"2ff537c0-40ae-4159-b53f-56ca8d1c0a92","page":"/copy-of-artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
