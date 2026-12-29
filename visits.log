@@ -302,3 +302,4 @@
 {"ts":"2026-12-29T00:58:24.330Z","event":"view","session_id":"2a4c2576-d5bd-4d3f-8d6b-46eacd19463e","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T01:07:39.315Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-29T02:18:56.556Z","event":"view","session_id":"d179c09a-1eeb-417f-8bb1-e29a754249c5","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"email","utm_medium":"flodesk","utm_campaign":"december_2026","utm_content":"refills_button"}
+{"ts":"2026-12-29T02:18:58.387Z","event":"view","session_id":"b1933b95-0822-441f-9406-4ef907214b9e","page":"/home-for-the-holidays","duration_seconds":"","referrer":"","utm_source":"email","utm_medium":"flodesk","utm_campaign":"december_2026","utm_content":"refills_button"}
