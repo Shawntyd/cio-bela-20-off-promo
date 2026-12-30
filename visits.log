@@ -593,3 +593,4 @@
 {"ts":"2026-12-30T00:05:09.584Z","event":"view","session_id":"9faf4af9-eb06-4de7-9434-3328123df78e","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T00:11:32.684Z","event":"view","session_id":"480b1cb7-2933-4f71-8921-62fbe5804b2b","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T00:11:35.780Z","event":"view","session_id":"480b1cb7-2933-4f71-8921-62fbe5804b2b","page":"/","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T00:12:08.046Z","event":"view","session_id":"480b1cb7-2933-4f71-8921-62fbe5804b2b","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
