@@ -751,3 +751,4 @@
 {"ts":"2026-12-30T16:47:28.470Z","event":"holiday_exit","session_id":"a98fd47c-51ae-477a-b02e-fa4d2a60b5c1","page":"/home-for-the-holidays","duration_seconds":6,"referrer":"","utm_source":"test","utm_medium":"internal","utm_campaign":"internal_test","utm_content":"","max_depth":"0","device":"desktop"}
 {"ts":"2026-12-30T16:49:51.975Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T16:50:00.152Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T16:50:04.413Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
