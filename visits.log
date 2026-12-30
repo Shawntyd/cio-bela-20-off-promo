@@ -811,3 +811,4 @@
 {"ts":"2026-12-30T19:09:20.211Z","event":"view","session_id":"ca4230f2-7e9d-4f8e-b6a7-9f49e3dcd438","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T19:09:27.375Z","event":"exit","session_id":"0c54cdc8-5c18-463c-a941-97091ac25171","page":"/booking/lash-by-artist","duration_seconds":9,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T19:20:12.673Z","event":"view","session_id":"90fb927a-98e8-48c5-85f0-60075f564152","page":"/waxing-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T19:51:42.974Z","event":"view","session_id":"98cb18fc-214b-4975-a02a-bcba4424cd96","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
