@@ -738,3 +738,4 @@
 {"ts":"2026-12-30T16:43:33.735Z","event":"view","session_id":"655d33cc-d9af-4967-9140-0e609fed7d52","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T16:43:34.855Z","event":"view","session_id":"a6a2366b-dae0-4167-8480-a4e16d4d0e53","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T16:43:54.705Z","event":"exit","session_id":"55fe637a-0080-46b0-93e2-99fe167788e2","page":"booking-nail-svc/waiver","duration_seconds":30,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T16:43:54.733Z","event":"view","session_id":"55fe637a-0080-46b0-93e2-99fe167788e2","page":"booking-nail-svc/deposit","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
