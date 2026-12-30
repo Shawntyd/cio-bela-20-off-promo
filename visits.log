@@ -624,3 +624,4 @@
 {"ts":"2026-12-30T00:44:09.098Z","event":"view","session_id":"5099ebe0-b92e-4fd4-bd7d-a721a59d6895","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T00:44:10.714Z","event":"view","session_id":"3ae9fe95-50bd-49d5-bdb8-c1f768428651","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T00:44:12.923Z","event":"view","session_id":"3ae9fe95-50bd-49d5-bdb8-c1f768428651","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T01:31:18.364Z","event":"view","session_id":"309e0a20-915a-44e5-9ea5-21f4da7e2fdd","page":"/wax-services","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
