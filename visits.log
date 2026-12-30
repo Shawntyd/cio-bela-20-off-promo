@@ -758,3 +758,4 @@
 {"ts":"2026-12-30T17:24:08.414Z","event":"view","session_id":"53d75a43-c1ff-4b03-8158-0b8417a56234","page":"/wax-consultation-viewer","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T17:24:26.686Z","event":"view","session_id":"3b7d5134-99df-4ad5-94e8-6473a6b1a15c","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T17:24:32.413Z","event":"view","session_id":"3b7d5134-99df-4ad5-94e8-6473a6b1a15c","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T17:24:36.489Z","event":"view","session_id":"3b7d5134-99df-4ad5-94e8-6473a6b1a15c","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
