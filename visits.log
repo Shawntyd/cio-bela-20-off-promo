@@ -823,3 +823,4 @@
 {"ts":"2026-12-30T19:53:31.108Z","event":"exit","session_id":"98cb18fc-214b-4975-a02a-bcba4424cd96","page":"booking-wax-svc/date","duration_seconds":7,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T20:01:26.073Z","event":"view","session_id":"d2143bf0-ae06-4b94-ad95-45a8421473bd","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-30T20:02:02.776Z","event":"view","session_id":"d2143bf0-ae06-4b94-ad95-45a8421473bd","page":"/wax-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-30T20:03:38.281Z","event":"view","session_id":"6aced0bb-f12d-49b4-83d7-757d8c0d49da","page":"/waxing-specialist-form","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
