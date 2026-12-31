@@ -1005,3 +1005,4 @@
 {"ts":"2026-12-31T17:46:14.053Z","event":"view","session_id":"3ab7bf5a-2751-4f43-a58e-552f082c7eda","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
 {"ts":"2026-12-31T17:46:15.809Z","event":"view","session_id":"3ab7bf5a-2751-4f43-a58e-552f082c7eda","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
 {"ts":"2026-12-31T18:24:55.384Z","event":"exit","session_id":"b0cbdd1f-afd1-4831-b883-8a779825a47a","page":"/","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T18:25:00.428Z","event":"exit","session_id":"8488b750-8729-49e3-abd3-e89f744da521","page":"/contact-us","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
