@@ -1016,3 +1016,4 @@
 {"ts":"2026-12-31T20:43:03.215Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T21:07:15.135Z","event":"view","session_id":"e0c99d0f-3545-4a53-bbfc-02a01e77c1d0","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T21:07:15.174Z","event":"view","session_id":"dfa65e0f-0ac9-416b-99a1-52a56b9964ec","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"https://www.ciobelasalons.com/copy-of-nails-by-service","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T21:07:17.348Z","event":"exit","session_id":"e0c99d0f-3545-4a53-bbfc-02a01e77c1d0","page":"booking-nail-svc/select-service","duration_seconds":2,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
