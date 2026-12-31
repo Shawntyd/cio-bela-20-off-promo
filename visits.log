@@ -930,3 +930,4 @@
 {"ts":"2026-12-31T05:07:15.115Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T05:23:06.877Z","event":"view","session_id":"b3a2df87-4d70-4c71-9178-0d8a5655ecb6","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T05:23:09.405Z","event":"view","session_id":"b3a2df87-4d70-4c71-9178-0d8a5655ecb6","page":"/copy-of-nails-by-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T05:23:13.135Z","event":"view","session_id":"b3a2df87-4d70-4c71-9178-0d8a5655ecb6","page":"booking-nail-svc/select-service","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
