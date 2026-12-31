@@ -856,3 +856,4 @@
 {"ts":"2026-12-31T00:36:10.990Z","event":"view","session_id":"e1086f2d-f300-4f6c-b88a-a77660d211e2","page":"booking-lash/time","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T00:36:14.868Z","event":"exit","session_id":"e1086f2d-f300-4f6c-b88a-a77660d211e2","page":"booking-lash/time","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T00:52:24.386Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T01:07:22.833Z","event":"view","session_id":"4fe52457-a036-4aa5-910a-9f297efcb845","page":"/book-lashes","duration_seconds":"","referrer":"https://www.ciobelasalons.com/book-lashes","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
