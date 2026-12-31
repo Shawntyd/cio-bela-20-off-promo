@@ -937,3 +937,4 @@
 {"ts":"2026-12-31T07:06:11.220Z","event":"view","session_id":"def1d526-4416-45e9-9b25-8a110b12283a","page":"/","duration_seconds":"","referrer":"https://lm.facebook.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T08:08:08.075Z","event":"view","session_id":"dae29aa4-7673-4ab6-bec0-f0e2f3289e23","page":"/tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T08:48:28.572Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T09:08:38.816Z","event":"view","session_id":"16d0d557-72b0-4205-b405-3a9be1eb2e54","page":"/1eyelashextensionsthewoodland-stx","duration_seconds":"","referrer":"","utm_source":"email","utm_medium":"flodesk","utm_campaign":"december_2026","utm_content":"lashes_tile"}
