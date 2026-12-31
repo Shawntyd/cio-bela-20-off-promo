@@ -1035,3 +1035,4 @@
 {"ts":"2026-12-31T21:29:42.333Z","event":"view","session_id":"c3846aba-64d2-4a91-8c27-e830202b141d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T22:27:04.054Z","event":"view","session_id":"dc9de8ae-f424-493b-a017-2cbe61b33187","page":"/blog","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T22:27:06.802Z","event":"exit","session_id":"dc9de8ae-f424-493b-a017-2cbe61b33187","page":"/blog","duration_seconds":3,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T22:49:51.164Z","event":"view","session_id":"e7dfe3cc-a152-4aca-906e-e648e52fcca0","page":"/","duration_seconds":"","referrer":"https://www.bing.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
