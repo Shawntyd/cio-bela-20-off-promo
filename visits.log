@@ -858,3 +858,4 @@
 {"ts":"2026-12-31T00:52:24.386Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T01:07:22.833Z","event":"view","session_id":"4fe52457-a036-4aa5-910a-9f297efcb845","page":"/book-lashes","duration_seconds":"","referrer":"https://www.ciobelasalons.com/book-lashes","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2026-12-31T01:07:22.832Z","event":"view","session_id":"e5247e18-c2e7-48f4-9fcc-4b45785c638d","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2026-12-31T02:11:34.199Z","event":"view","session_id":"e05b5a9b-84ef-4fa3-bb45-01d965759d7d","page":"/","duration_seconds":"","referrer":"","utm_source":"chatgpt.com","utm_medium":"","utm_campaign":"","utm_content":""}
