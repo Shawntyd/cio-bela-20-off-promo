@@ -1079,3 +1079,4 @@
 {"ts":"2027-01-01T09:53:05.536Z","event":"view","session_id":"79e98411-127a-40a2-b601-faeccee9e190","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T09:54:29.137Z","event":"view","session_id":"2ee02979-a3fc-4f7b-ade9-cbb380e69e57","page":"/tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T09:54:30.314Z","event":"view","session_id":"6f07f638-b902-4c57-a3a4-8f808d7a8cad","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-01T09:54:33.596Z","event":"exit","session_id":"6f07f638-b902-4c57-a3a4-8f808d7a8cad","page":"/join-our-team","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
