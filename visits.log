@@ -1089,3 +1089,4 @@
 {"ts":"2027-01-01T11:58:39.294Z","event":"exit","session_id":"a8c62872-bf22-420e-8f54-ed13881b8d16","page":"/waxing-specialist-form","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T12:18:43.014Z","event":"view","session_id":"3a793759-1c36-43c5-b0be-6750bd76be75","page":"/wax-services","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
 {"ts":"2027-01-01T12:33:09.303Z","event":"view","session_id":"51f95c47-98f8-420f-ab43-2e787efd2f3c","page":"/waxing-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-01T12:33:11.740Z","event":"view","session_id":"51f95c47-98f8-420f-ab43-2e787efd2f3c","page":"/waxing-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
