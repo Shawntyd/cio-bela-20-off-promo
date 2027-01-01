@@ -1076,3 +1076,4 @@
 {"ts":"2027-01-01T09:45:39.356Z","event":"view","session_id":"5658b3d7-7525-498c-baca-5cb93d5e54f2","page":"/wax-services","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
 {"ts":"2027-01-01T09:52:06.116Z","event":"view","session_id":"a59097d3-2a92-49fb-8bda-1a6d06c14c9d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T09:53:02.524Z","event":"view","session_id":"79e98411-127a-40a2-b601-faeccee9e190","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-01T09:53:05.536Z","event":"view","session_id":"79e98411-127a-40a2-b601-faeccee9e190","page":"/wax-services-selection","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
