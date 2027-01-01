@@ -1086,3 +1086,4 @@
 {"ts":"2027-01-01T10:04:35.221Z","event":"view","session_id":"95e7467a-7c90-46a3-8511-65f60fb7d6c6","page":"/cart-page","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T10:30:38.953Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T11:58:33.905Z","event":"view","session_id":"a8c62872-bf22-420e-8f54-ed13881b8d16","page":"/waxing-specialist-form","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-01T11:58:39.294Z","event":"exit","session_id":"a8c62872-bf22-420e-8f54-ed13881b8d16","page":"/waxing-specialist-form","duration_seconds":6,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
