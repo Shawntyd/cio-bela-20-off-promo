@@ -1081,3 +1081,4 @@
 {"ts":"2027-01-01T09:54:30.314Z","event":"view","session_id":"6f07f638-b902-4c57-a3a4-8f808d7a8cad","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T09:54:33.596Z","event":"exit","session_id":"6f07f638-b902-4c57-a3a4-8f808d7a8cad","page":"/join-our-team","duration_seconds":4,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-01T09:58:14.002Z","event":"view","session_id":"4c1bfca9-6f3b-481d-afde-fd877a8d064c","page":"/hair-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-01T09:59:29.596Z","event":"view","session_id":"50beba9f-52a9-44ad-9987-05938895baa0","page":"/1eyelashextensionsthewoodland-stx","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
