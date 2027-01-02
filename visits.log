@@ -1245,3 +1245,4 @@
 {"ts":"2027-01-02T16:00:07.719Z","event":"view","session_id":"66134c4e-76e7-4059-9150-aede7a2a2cc8","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T16:27:18.116Z","event":"view","session_id":"af8ff26b-a110-47b9-a5f1-ef59e939066d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T16:27:47.971Z","event":"view","session_id":"af8ff26b-a110-47b9-a5f1-ef59e939066d","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T16:29:55.784Z","event":"view","session_id":"e4035ee3-8848-4c67-8386-85501888969c","page":"/copy-of-artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
