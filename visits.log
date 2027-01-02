@@ -1248,3 +1248,4 @@
 {"ts":"2027-01-02T16:29:55.784Z","event":"view","session_id":"e4035ee3-8848-4c67-8386-85501888969c","page":"/copy-of-artist-management-portable","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T16:29:57.327Z","event":"view","session_id":"af8ff26b-a110-47b9-a5f1-ef59e939066d","page":"/booking/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T16:29:57.408Z","event":"view","session_id":"af8ff26b-a110-47b9-a5f1-ef59e939066d","page":"/hair-by-artist","duration_seconds":"","referrer":"https://www.ciobelasalons.com/hair-services","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T16:29:56.201Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
