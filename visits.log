@@ -1188,3 +1188,4 @@
 {"ts":"2027-01-02T04:37:41.455Z","event":"view","session_id":"06a78d86-8529-46e6-b942-f8ef8f5be2fd","page":"/wax-services","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T05:08:55.202Z","event":"view","session_id":"1c60aecc-09ca-4b0b-9ab7-6593acb614b4","page":"/join-our-team","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T05:12:37.747Z","event":"view","session_id":"dc5a8467-06f4-4698-a468-575f756b98bf","page":"/waxing-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T05:38:17.146Z","event":"view","session_id":"1a6b4c22-02f5-4c1d-985b-0095e070a728","page":"/hair-onboarding","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
