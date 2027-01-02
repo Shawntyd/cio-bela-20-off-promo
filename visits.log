@@ -1230,3 +1230,4 @@
 {"ts":"2027-01-02T12:33:44.889Z","event":"view","session_id":"88ca8d88-a4c6-4c63-8e08-3d6089fb3a67","page":"/product-page/5-tanning-sessions","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T12:37:55.386Z","event":"view","session_id":"d4692ba0-3de5-4a5a-966d-5ad6c5ec7610","page":"/product-page/brazilian-blowout","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T12:46:26.779Z","event":"view","session_id":"ccca7b34-7572-46c3-b035-1b4342792744","page":"/product-page/reverse-balayage-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T12:47:50.508Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
