@@ -1199,3 +1199,4 @@
 {"ts":"2027-01-02T07:20:07.814Z","event":"view","session_id":"cff58804-bbe0-4e20-b852-7bda7befc7cc","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T07:42:18.637Z","event":"view","session_id":"93c519cb-9f9b-424c-b05b-c02487019971","page":"/blog","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T08:28:09.409Z","event":"view","session_id":"2cd48c52-a396-4e52-85c4-c0638f3d90ff","page":"/1eyelashextensionsthewoodland-stx","duration_seconds":"","referrer":"https://www.google.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T08:28:40.432Z","event":"view","session_id":"2cd48c52-a396-4e52-85c4-c0638f3d90ff","page":"/booking/lash-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
