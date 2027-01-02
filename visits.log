@@ -1241,3 +1241,4 @@
 {"ts":"2027-01-02T15:14:27.027Z","event":"view","session_id":"dc5645e6-b0e7-4034-85fd-25c0762d70da","page":"/product-page/3-months-of-tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T15:14:39.470Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T15:14:40.980Z","event":"view","session_id":"","page":"","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T15:24:04.496Z","event":"view","session_id":"2e31f2eb-59fa-4389-82a2-1c8d24530976","page":"/wax-services","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
