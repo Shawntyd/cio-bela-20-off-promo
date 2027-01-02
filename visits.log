@@ -1225,3 +1225,4 @@
 {"ts":"2027-01-02T12:06:04.956Z","event":"view","session_id":"eab13bc7-b425-41b0-b104-735fbb476523","page":"/product-page/2-months-of-tanning","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T12:06:25.992Z","event":"view","session_id":"74f8bb8c-e953-4e45-96c9-319caaa4ca8b","page":"/blog","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T12:06:53.217Z","event":"view","session_id":"3f7c712a-5743-4028-b6c7-3516399529e7","page":"/product-page/full-balayage-lashes","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T12:06:57.874Z","event":"exit","session_id":"3f7c712a-5743-4028-b6c7-3516399529e7","page":"/product-page/full-balayage-lashes","duration_seconds":5,"referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
