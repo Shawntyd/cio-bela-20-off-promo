@@ -1244,3 +1244,4 @@
 {"ts":"2027-01-02T15:24:04.496Z","event":"view","session_id":"2e31f2eb-59fa-4389-82a2-1c8d24530976","page":"/wax-services","duration_seconds":"","referrer":"https://instagram.com/","utm_source":"meta","utm_medium":"paid","utm_campaign":"waxing_ad","utm_content":"wax_ad"}
 {"ts":"2027-01-02T16:00:07.719Z","event":"view","session_id":"66134c4e-76e7-4059-9150-aede7a2a2cc8","page":"/hair-by-artist","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
 {"ts":"2027-01-02T16:27:18.116Z","event":"view","session_id":"af8ff26b-a110-47b9-a5f1-ef59e939066d","page":"/","duration_seconds":"","referrer":"","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
+{"ts":"2027-01-02T16:27:47.971Z","event":"view","session_id":"af8ff26b-a110-47b9-a5f1-ef59e939066d","page":"/hair-services","duration_seconds":"","referrer":"https://www.ciobelasalons.com/","utm_source":"","utm_medium":"","utm_campaign":"","utm_content":""}
